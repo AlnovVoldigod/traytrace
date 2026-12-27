@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- default-src 'none' makes the browser itself block every upload: answers cannot leave this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>TrayTrace: which dish should the lab test first?</title>
+<style>
+:root {
+  --paper: #fff; --bar: #e2f0e1; --mark: #ffe83d;
+  --ink: #14201a; --ink-2: #47564d; --well: #3f7d5b;
+  --side: max(clamp(1rem, 3vw, 2.5rem), (100vw - 80rem) / 2);
+  --name: 13rem;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 var(--side) 4rem; background: var(--paper); color: var(--ink); font: 1rem/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1, h2, h3, p, ul, ol { margin: 0; }
+h1, .doc h2 { font-size: 1.25rem; line-height: 1.25; }
+p, li { max-width: 66ch; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .15em; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.quiet { color: var(--ink-2); }
+
+.urgent { max-width: none; margin: 0 calc(-1 * var(--side)); padding: .55rem var(--side); background: var(--ink); color: #fff; }
+/* The whole page keeps the two columns of the table: names on the left, content on the right. */
+.top, .doc { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); }
+.top { padding-top: 1.4rem; align-items: baseline; }
+.top b { font-size: 1.25rem; }
+.top h1 ~ p { margin-top: .3rem; max-width: 100ch; }
+.top h1 ~ p:last-child { margin-bottom: .7rem; }
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.4rem; }
+#examples { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+label, button { font: inherit; color: inherit; cursor: pointer; }
+label { background: var(--ink); color: #fff; font-weight: 700; padding: .65rem 1rem; }
+label:hover { background: #33453b; }
+.link, .tools a { min-height: 44px; display: inline-flex; align-items: center; padding: 0; background: none; border: 0; text-align: left; text-decoration: underline; text-underline-offset: .15em; }
+.link:hover, .tools a:hover, .pick:hover { text-decoration-thickness: 2px; }
+.link[aria-pressed=true] { font-weight: 700; text-decoration: none; }
+input:focus-visible + label, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #1257c4; outline-offset: 2px; }
+.dropping { outline: 6px dashed var(--ink); outline-offset: -10px; }
+
+.verdict { margin-top: 1.7rem; }
+.verdict h2 { font-size: clamp(2.2rem, 5.4vw, 4.2rem); line-height: 1; letter-spacing: -.035em; overflow-wrap: anywhere; outline: none; max-width: 22ch; }
+.verdict { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+.verdict h2 { grid-column: 1 / -1; margin-bottom: 1rem; }
+.verdict p { grid-column: 2; margin-bottom: .3rem; }
+.verdict h2 + p { grid-column: 1; grid-row: 2 / span 4; font-size: 1.25rem; line-height: 1.35; }
+.error { margin-top: 1.6rem; border: 3px solid var(--ink); background: var(--mark); padding: 1rem 1.2rem; max-width: none; outline: none; }
+
+/* The answers themselves: a column per person, a row per dish, on the green-striped paper line lists were printed on. */
+.key { margin: 1.5rem 0 .5rem; max-width: 100ch; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; font-weight: 400; padding: 0; vertical-align: middle; }
+.dishes { table-layout: fixed; font-variant-numeric: tabular-nums; }
+.dishes thead th { vertical-align: bottom; padding-bottom: .4rem; line-height: 1.25; }
+.dishes thead th + th { width: 9.8rem; padding-left: 1.2rem; }
+.dishes tbody tr { position: relative; height: 44px; box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); }
+.dishes tbody tr:nth-child(odd) { background: var(--bar); box-shadow: 0 0 0 100vmax var(--bar); }
+.dishes tbody tr.suspect { background: var(--mark); box-shadow: 0 0 0 100vmax var(--mark); }
+.dishes td { padding-left: 1.2rem; white-space: nowrap; }
+.dishes td b { display: inline-block; min-width: 3.1rem; font-size: 1.15rem; }
+.row { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); align-items: center; }
+.row > :first-child { padding: .3rem .8rem .3rem 0; line-height: 1.2; }
+.row small { display: block; font-size: .875rem; }
+.pick { font-weight: 700; padding: 0; border: 0; background: none; text-align: left; overflow-wrap: anywhere; }
+.pick::after { content: ""; position: absolute; inset: 0; }
+.pick:focus-visible { outline: none; }
+.pick:focus-visible::after { outline: 3px solid #1257c4; outline-offset: -3px; }
+.pick[aria-pressed=true]::after { left: -.8rem; border-left: 5px solid var(--ink); }
+canvas { display: block; width: 100%; height: 36px; }
+.sides { display: flex; justify-content: space-between; }
+.sides b::before { content: ""; display: inline-block; width: .7em; height: .9em; margin-right: .4em; vertical-align: -1px; background: var(--ink); }
+.sides b + b::before { background: var(--well); }
+.after { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; margin-top: .5rem; align-items: center; }
+
+.doc { margin-top: 2.6rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
+.doc h2 { padding-right: 1.5rem; }
+.doc p + p, .doc table + p { margin-top: .7rem; }
+.doc ol, .doc ul { padding-left: 1.2rem; }
+.doc li + li { margin-top: .4rem; }
+.doc ol + p { margin-top: 1rem; }
+.score { margin: 1.1rem 0 1.3rem; }
+.score th, .score td { padding: .5rem 1rem .5rem 0; vertical-align: top; }
+.score thead th { vertical-align: bottom; }
+.score tbody th { width: 30%; }
+.score tbody tr, #outbreaks tr { border-top: 1px solid #14201a40; }
+.score b { display: block; font-size: 1.7rem; line-height: 1.1; }
+.score i { display: block; height: 14px; margin-top: .3rem; width: calc(var(--n) * 7px); background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 7px); }
+summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 700; width: fit-content; }
+.list th, .list td { padding: .5rem 1rem .5rem 0; vertical-align: top; }
+.list thead th { font-weight: 700; }
+#outbreaks .right td:last-child { font-weight: 700; }
+
+@media screen and (max-width: 48rem) {
+  .top, .doc, .verdict { grid-template-columns: minmax(0, 1fr); }
+  .top > b { margin-bottom: .5rem; }
+  .top > span { margin-top: .6rem; }
+  .verdict p, .verdict h2 + p { grid-column: 1; grid-row: auto; }
+  .doc h2 { margin-bottom: .7rem; }
+  /* The strip leaves its cell and takes the full width under the name and numbers. */
+  .row { display: block; }
+  .row > :first-child { display: block; padding-block: 0; }
+  .dishes thead tr { position: relative; }
+  .dishes thead th { padding-bottom: 1.9rem; }
+  .dishes thead th + th { width: 5.6rem; padding-left: .5rem; }
+  .sides { position: absolute; left: 0; right: 0; bottom: .3rem; }
+  .dishes tbody th, .dishes td { padding-bottom: 40px; padding-top: .3rem; vertical-align: top; }
+  .dishes td { padding-left: .5rem; }
+  .dishes td b { display: block; }
+  canvas { position: absolute; left: 0; bottom: 5px; height: 32px; }
+  .score i { width: calc(var(--n) * 2px); background: var(--ink); }
+  .score th, .score td { padding-right: .4rem; }
+  .list table, .list tbody, .list tr, .list td, .list tbody th { display: block; padding: 0; }
+  .list thead { display: none; }
+  .list tbody tr { padding: .7rem 0; }
+  .list td:nth-child(2)::before { content: "Investigators named: "; }
+  .list td:nth-child(3)::before { content: "TrayTrace: "; }
+}
+@media print {
+  html { font-size: 12px; }
+  body { padding: 0; }
+  header, .doc, .link, .key span { display: none !important; }
+  .dishes tbody tr { box-shadow: none !important; }
+  .verdict { margin: 0; }
+  .dishes { --name: 9rem; }
+  .dishes thead th + th { width: 8rem; }
+  .dishes tbody tr { height: 30px; break-inside: avoid; }
+  canvas { height: 24px; }
+  .pick::after { border: 0 !important; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<header>
+  <p class="urgent">Someone is ill right now? Get medical help first, then tell the local health office.</p>
+  <div class="top">
+    <b>TrayTrace</b>
+    <div>
+      <h1>A school lunch made people ill. Which dish should the lab test first?</h1>
+      <p>TrayTrace helps a school nurse or health officer decide. Ask everyone who shared the meal, ill or well, what they ate. It compares the answers dish by dish.</p>
+      <p class="quiet">In January 2026, 604 of 3,976 people fell ill after free school meals in Wonogiri, Indonesia. <a href="https://jurnal2.globalhealthsciencegroup.com/index.php/PICNHS/article/download/1632/1032/8823">The report</a> had no well people to compare them with. TrayTrace adds that comparison.</p>
+    </div>
+    <span>Your outbreak</span>
+    <div class="tools">
+      <input type="file" id="file" accept=".csv,text/csv"><label for="file">Open your answers (CSV)</label>
+      <a href="#collect">How to collect answers</a>
+      <a href="practice-answers.csv" download>Practice file</a>
+      <span class="quiet">The file stays on this device.</span>
+    </div>
+    <span>Real outbreaks</span>
+    <div id="examples"></div>
+  </div>
+</header>
+<main>
+  <div id="result"></div>
+
+  <section class="doc">
+    <h2>How often it is right</h2>
+    <div>
+      <p>We ran TrayTrace’s ranking on 38 published outbreaks where a lab finding in the food or water backs the dish investigators named.</p>
+      <table class="score">
+        <thead><tr><td></td><th scope="col">Same dish first</th><th scope="col">Not enough evidence, or a tie</th><th scope="col">Another dish first</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">TrayTrace, asking everyone</th><td><b>25</b><i style="--n:25"></i></td><td><b>8</b><i style="--n:8"></i></td><td><b>5</b><i style="--n:5"></i></td></tr>
+          <tr><th scope="row">Asking only ill people, and picking the dish most of them ate</th><td><b>14</b><i style="--n:14"></i></td><td><b>5</b><i style="--n:5"></i></td><td><b>19</b><i style="--n:19"></i></td></tr>
+        </tbody>
+      </table>
+      <p id="schools"></p>
+      <p>In all 5 of TrayTrace’s misses, the named dish came second.</p>
+      <p>In 8 more outbreaks investigators named no dish. TrayTrace still pointed to one in 3 of them.</p>
+      <details class="list">
+        <summary>All 38 outbreaks and their sources</summary>
+        <table>
+          <thead><tr><th scope="col">Outbreak</th><th scope="col">Dish investigators named</th><th scope="col">TrayTrace</th></tr></thead>
+          <tbody id="outbreaks"></tbody>
+        </table>
+      </details>
+    </div>
+  </section>
+
+  <section class="doc">
+      <h2 id="collect" tabindex="-1">Collect the answers</h2>
+      <div>
+      <ol>
+        <li>Make a Google Form. Turn off email collection and ask for no names.</li>
+        <li>Add a multiple choice question, “After the meal, were you ill or well?”, with the answers Ill and Well.</li>
+        <li>Add a multiple choice grid, “What did you eat?”. Give each dish a row, and use the columns Ate it, Did not eat it and Don’t remember.</li>
+        <li>Send it to everyone who got the meal, and say that answers from people who feel fine matter just as much. Do not say which dish you suspect.</li>
+        <li>When answers stop coming in, download the responses as CSV, unzip the file and open it here.</li>
+      </ol>
+      <p class="quiet">Indonesian answers work too: Sakit, Sehat, Makan, Tidak makan, Tidak ingat.</p>
+      <p class="quiet">The browser blocks this page from sending your file anywhere.</p>
+      </div>
+  </section>
+
+  <section class="doc">
+      <h2>What it cannot tell you</h2>
+      <ul>
+        <li>It does not prove which food made people ill. Only a laboratory can confirm that, so keep the leftovers cold.</li>
+        <li>It cannot judge a dish that nearly everyone ate, or nearly everyone skipped.</li>
+        <li>Rumours change what people remember. Ask early.</li>
+        <li>One class is usually too few. Combine every class served by the same kitchen.</li>
+      </ul>
+  </section>
+</main>
+
+<script src="engine.js"></script>
+<script src="examples.js"></script>
+<script src="evidence.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const list = names => names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+
+const share = (ill, total) => total ? Math.round(100 * ill / total) : null;
+
+function dishRow({ dish, table: [a, b, c, d], judgeable }, suspect) {
+  const name = el('span', {}, el('button', { className: 'pick', textContent: dish }));
+  if (suspect) name.append(el('small', { textContent: 'Test first' }));
+  if (!judgeable) name.append(el('small', { textContent: a + b < c + d ? 'Too few people ate it to judge' : 'Too few people skipped it to judge' }));
+  const cell = (ill, total) => el('td', {}, el('b', { textContent: total ? `${share(ill, total)}%` : 'Nobody' }), total ? `${ill} of ${total}` : '');
+  return el('tr', { className: suspect ? 'suspect' : '' },
+    el('th', { scope: 'row' }, el('span', { className: 'row' }, name, el('canvas', { ariaHidden: 'true' }))), cell(a, a + b), cell(c, c + d));
+}
+
+// One column per person, ill people first. Choosing a dish moves those who ate it to the front of their group.
+function answersTable({ ranked, suspects }, rows) {
+  const ill = rows.filter(r => r.ill).length, status = el('p', { className: 'sr', role: 'status' });
+  const head = el('tr', {}, el('th', { scope: 'col' }, el('span', { className: 'row' }, el('span', { textContent: 'Dish' }),
+    el('span', { className: 'sides' }, el('b', { textContent: `${ill} ill` }), el('b', { textContent: `${rows.length - ill} well` })))),
+  el('th', { scope: 'col', textContent: 'Fell ill, of those who ate it' }), el('th', { scope: 'col', textContent: 'Fell ill, of those who did not' }));
+  const body = el('tbody', {}, ...ranked.map(x => dishRow(x, suspects.includes(x.dish))));
+  const strips = [...body.querySelectorAll('canvas')], picks = [...body.querySelectorAll('.pick')];
+  const colour = name => getComputedStyle(document.documentElement).getPropertyValue(name);
+  const place = dish => {
+    const rank = r => (r.ill ? 0 : 3) + [true, null, false].indexOf(r.ate[dish]);
+    const at = [];
+    rows.map((r, i) => i).sort((i, j) => rank(rows[i]) - rank(rows[j])).forEach((i, k) => { at[i] = k; });
+    return at;
+  };
+  let at = place(ranked[0].dish), frame;
+  const draw = () => strips.forEach((c, k) => {
+    const scale = Math.max(2, devicePixelRatio), width = c.clientWidth, height = c.clientHeight, ctx = c.getContext('2d');
+    if (!width) return;
+    c.width = width * scale; c.height = height * scale; ctx.scale(scale, scale);
+    const gap = ill && ill < rows.length ? 14 : 0, w = (width - gap) / rows.length, air = w > 4 ? 1 : w > 2 ? .5 : 0;
+    // Several people can share a pixel in large files. Adding them up keeps full areas solid and half-full ones pale.
+    if (!air) ctx.globalCompositeOperation = 'lighter';
+    rows.forEach((r, i) => {
+      const ate = r.ate[ranked[k].dish];
+      if (ate === false) return;
+      ctx.fillStyle = r.ill ? colour('--ink') : colour('--well');
+      ctx.fillRect(at[i] * w + (r.ill ? 0 : gap), ate ? 0 : height / 2 - 1, w - air, ate ? height : 2);
+    });
+  });
+  const pick = i => {
+    picks.forEach((p, j) => { p.ariaPressed = String(i === j); });
+    const { dish, table: [a, b, c, d] } = ranked[i], from = at, to = place(dish), start = performance.now();
+    status.textContent = `Sorted by ${dish}. Ate it: ${a} ill, ${b} well. Did not eat it: ${c} ill, ${d} well.`;
+    // shortcut: no movement above 20,000 cells, draw all strips on one canvas if larger files need it
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches || rows.length * ranked.length > 20000;
+    cancelAnimationFrame(frame);
+    const step = now => {
+      const t = still ? 1 : Math.min(1, Math.max(0, (now - start) / 700)), ease = 1 - (1 - t) ** 3;
+      at = to.map((x, k) => from[k] + (x - from[k]) * ease);
+      draw();
+      if (t < 1) frame = requestAnimationFrame(step);
+    };
+    step(start);
+  };
+  picks.forEach((p, i) => { p.onclick = () => pick(i); p.ariaPressed = String(!i); });
+  new ResizeObserver(draw).observe(body);
+  return [el('table', { className: 'dishes' }, el('thead', {}, head), body), status];
+}
+
+function verdictWell({ verdict, suspects, ranked }, rows) {
+  const well = el('section', { className: 'verdict' });
+  const say = text => well.append(el('p', { textContent: text }));
+  const title = text => well.append(el('h2', { textContent: text, tabIndex: -1 }));
+  if (verdict === 'unclear') {
+    title('Not enough evidence yet');
+    say(rows.every(r => r.ill) ? 'Nobody who stayed well has answered. Without them there is nothing to compare.'
+      : `${ranked[0].dish} comes closest, but chance could explain the difference. Collect more answers, above all from people who stayed well and from people who skipped a dish.`);
+  } else {
+    title(`Test first: ${list(suspects)}`);
+    if (verdict === 'several') say('These answers cannot single out one of them. Test all of them.');
+    else {
+      const [a, b, c, d] = ranked[0].table;
+      // The first sentence says what the strip shows; the second matches the two columns of percentages.
+      say(`${a} of the ${a + c} ill people ate it, but ${b ? `only ${b}` : 'none'} of the ${b + d} well people did.`);
+      say(`Of those who ate it, ${share(a, a + b)}% fell ill. Of those who did not, ${share(c, c + d)}% did.`);
+      if (rows.length > a + b + c + d) say(`${rows.length - a - b - c - d} did not remember and are not counted.`);
+      if (a < c) say('Most of the ill people did not eat it, so look for a second source too.');
+    }
+    say('This is a reason to test, not proof.');
+  }
+  const blind = ranked.filter(x => !x.judgeable).map(x => x.dish);
+  if (blind.length) say(`Not cleared, because the answers cannot judge ${blind.length > 1 ? 'them' : 'it'}: ${list(blind)}.`);
+  return well;
+}
+
+function show(name, csv, example) {
+  const out = $('result');
+  for (const b of $('examples').children) b.ariaPressed = String(b.textContent === example?.title);
+  try {
+    if (!csv.trim()) throw Error('This file is empty.');
+    const { rows, dishes, dropped, ignored } = readAnswers(csv);
+    if (!rows.length) throw Error('This file has no answers yet.');
+    const result = analyse(rows, dishes), ill = rows.filter(r => r.ill).length;
+    const read = el('p', { className: 'read quiet' }, example ? el('a', { href: example.source, textContent: name }) : name,
+      `. ${rows.length} answers: ${ill} ill, ${rows.length - ill} well.`);
+    if (example) read.append(` ${example.found}`);
+    if (dropped) read.append(` ${dropped} left out because they did not say ill or well.`);
+    if (ignored.length) read.append(` Columns not used: ${ignored.join(', ')}.`);
+    const unsure = rows.some(r => Object.values(r.ate).includes(null)) ? ' A dash: they did not remember.' : '';
+    out.replaceChildren(verdictWell(result, rows),
+      el('p', { className: 'key' }, `Each column is one person. A filled cell means they ate that dish.${unsure} Look for a row that is full among the ill and empty among the well. `, el('span', { textContent: 'Choose a dish to line people up by it.' })),
+      ...answersTable(result, rows),
+      el('div', { className: 'after' }, read, el('button', { className: 'link', textContent: 'Print or save as PDF', onclick: () => print() })));
+  } catch (e) {
+    out.replaceChildren(el('p', { className: 'error', textContent: `${name}: ${e.message}`, tabIndex: -1 }));
+  }
+}
+
+const showExample = x => show(`Real example: ${x.title}`, x.csv, x);
+// Moving focus scrolls to the answer and makes screen readers read it.
+const reveal = () => document.querySelector('.verdict h2, .error').focus();
+const open = async f => { if (f) { show(f.name, await f.text()); reveal(); } };
+
+$('file').onchange = async e => { await open(e.target.files[0]); e.target.value = ''; };
+// Without this, a CSV dropped on the page would replace the page.
+ondragover = e => { e.preventDefault(); document.body.className = 'dropping'; };
+ondragleave = e => { if (!e.relatedTarget) document.body.className = ''; };
+ondrop = e => { e.preventDefault(); document.body.className = ''; open(e.dataTransfer.files[0]); };
+for (const x of EXAMPLES) $('examples').append(el('button', { className: 'link', textContent: x.title, onclick: () => { showExample(x); reveal(); } }));
+showExample(EXAMPLES[0]);
+
+const schools = EVIDENCE.filter(o => /school|college/i.test(o.setting)), n = outcome => schools.filter(o => o.outcome === outcome).length;
+$('schools').textContent = `${schools.length} of the 38 involved a school or college. There it put the same dish first in ${n('right')}, had too little evidence in ${n('unclear')} and put another dish first in ${n('wrong')}.`;
+for (const o of EVIDENCE) $('outbreaks').append(el('tr', { className: o.outcome },
+  el('th', { scope: 'row' }, el('a', { href: o.url, textContent: `${o.country}, ${o.year}` }), `: ${o.setting}`), el('td', { textContent: o.dish }),
+  el('td', { textContent: { right: 'Same dish first', unclear: 'Not enough evidence', wrong: `Put this second, after ${o.top}` }[o.outcome] })));
+</script>
+</body>
+</html>

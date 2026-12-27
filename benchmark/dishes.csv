@@ -1,0 +1,1016 @@
+outbreak_id,dish,ate_ill,ate_well,not_ill,not_well
+id_bogor_factory_2005,Nasi,120,181,2,4
+id_bogor_factory_2005,Bistik,120,158,2,27
+id_bogor_factory_2005,Sop,116,162,6,23
+id_bogor_factory_2005,Pisang,92,138,30,47
+id_bogor_factory_2005,Sambal,105,151,17,34
+id_bogor_factory_2005,Air minum,86,127,36,58
+id_bogor_factory_2005,Kerupuk,102,162,20,23
+id_bogor_factory_2005,Teh botol,27,52,95,133
+id_magelang_2012,Sambal,23,8,2,8
+id_magelang_2012,Nagasari,18,10,7,6
+id_magelang_2012,Tahu susur,17,15,8,1
+id_magelang_2012,Kari ayam,24,8,1,8
+id_magelang_2012,Nasi putih,24,12,1,4
+id_magelang_2012,Brownis,18,12,7,4
+id_banjaroyo_2014,Nasi,56,13,4,47
+id_banjaroyo_2014,Ayam goreng bacem,52,13,8,47
+id_banjaroyo_2014,Gudeg,49,12,11,48
+id_banjaroyo_2014,Sambal krecek,46,13,14,47
+id_banjaroyo_2014,Telur bacem,48,14,12,46
+id_banjaroyo_2014,Kacang rebus,39,22,21,38
+id_banjaroyo_2014,Pisang rebus,29,13,31,47
+id_banjaroyo_2014,Buah naga,20,14,40,46
+id_banjaroyo_2014,Geblek,31,18,29,42
+id_banjaroyo_2014,Tempe koro,23,16,37,44
+id_banjaroyo_2014,Tempe benguk,20,12,40,48
+id_banjaroyo_2014,Tiwul,26,26,34,34
+id_banjaroyo_2014,Nasi jagung,21,27,39,33
+id_banjaroyo_2014,Bajingan,16,14,44,46
+id_banjaroyo_2014,Klepon,29,21,31,39
+id_banjaroyo_2014,Gula semut,35,23,25,37
+id_kepek_2017,Gulai kambing,79,13,0,54
+id_kepek_2017,Oseng-oseng sosis,38,25,41,42
+id_kepek_2017,Acar,35,10,44,57
+id_kepek_2017,Nasi,58,12,21,55
+id_kepek_2017,Krupuk,39,11,40,56
+id_kepek_2017,Jeruk,24,14,55,53
+id_parikesit_2019,Nasi,218,47,7,4
+id_parikesit_2019,Ayam Goreng,184,43,41,8
+id_parikesit_2019,Sambel Goreng Ati Ampela,213,28,12,23
+id_parikesit_2019,Gudeg,145,24,80,27
+id_parikesit_2019,Tahu Susur,171,43,54,8
+id_parikesit_2019,Lapis,180,38,45,13
+id_parikesit_2019,Kacang,161,39,64,12
+id_bantul_iftar_2019,Rice Roll,179,99,9,16
+id_bantul_iftar_2019,Chicken Satay,186,101,2,14
+id_bantul_iftar_2019,Peanut Sauce,175,92,13,23
+id_bantul_iftar_2019,Tahu Bakso,116,78,72,37
+id_bantul_iftar_2019,Chili Sauce,44,17,144,98
+id_bantul_iftar_2019,Tea,139,84,49,31
+id_gunungkidul_school_2024,Egg macaroni,7,8,5,82
+id_gunungkidul_school_2024,Siomai,4,10,8,80
+id_gunungkidul_school_2024,Rolled egg,1,12,11,78
+id_kacepit_2024,Nasi,29,6,15,8
+id_kacepit_2024,Ayam,17,2,27,12
+id_kacepit_2024,Lele Goreng,19,6,25,8
+id_kacepit_2024,Mie,11,1,33,13
+id_kacepit_2024,Pecel,18,5,26,9
+id_kacepit_2024,Sambal Pecel,14,1,30,13
+id_kacepit_2024,Tempe Kemul,15,3,29,11
+id_kacepit_2024,Sirup Kelapa Durian,44,3,0,11
+id_kacepit_2024,Teh,23,5,21,9
+id_kacepit_2024,Air Mineral,17,2,27,12
+id_gentan_2024,Sambal,48,22,14,40
+id_gentan_2024,Roll Pisang,16,8,46,54
+id_gentan_2024,Lalapan,31,15,31,47
+id_gentan_2024,Nasi,46,26,16,36
+id_gentan_2024,Pisang,32,19,30,43
+id_gentan_2024,Kacang Oven,12,8,50,54
+id_gentan_2024,Ayam Bakar,60,44,2,18
+id_gentan_2024,Tahu Bakso,13,11,49,51
+id_banyumas_tahlilan_2024,Ikan Mujair,8,0,19,8
+id_banyumas_tahlilan_2024,Lele,9,1,18,7
+id_banyumas_tahlilan_2024,Ayam,10,5,17,3
+id_banyumas_tahlilan_2024,Nasi,26,8,1,0
+id_banyumas_tahlilan_2024,Singkong,24,8,3,0
+id_banyumas_tahlilan_2024,Kuah,24,8,3,0
+id_banyumas_tahlilan_2024,Sambal,23,8,4,0
+kr_kimchi_schools_2012,Rice,534,514,14,41
+kr_kimchi_schools_2012,Sauced chicken,524,534,24,56
+kr_kimchi_schools_2012,Fresh lettuce,368,281,166,379
+kr_kimchi_schools_2012,Folded egg,416,394,129,190
+kr_kimchi_schools_2012,Beef rib,414,407,131,178
+kr_kimchi_schools_2012,Radish kimchi,466,275,95,278
+us_ri_school_ham_1990,Ham,64,39,1,28
+us_ri_school_ham_1990,Baked beans,19,8,46,59
+us_ri_school_ham_1990,Corn,36,31,29,36
+us_ri_school_ham_1990,Bread and butter,44,43,21,24
+us_ri_school_ham_1990,Chocolate pudding,39,50,26,17
+us_ri_school_ham_1990,Vanilla pudding,3,2,43,59
+us_ri_school_ham_1990,Milk,60,58,5,9
+kr_yellowtail_2016,Steamed rice with glutinous millet,55,170,0,1
+kr_yellowtail_2016,Seaweed/beef soup,51,149,4,22
+kr_yellowtail_2016,Yellowtail steak,54,146,1,25
+kr_yellowtail_2016,Sweet-and-sour mushrooms,54,168,1,3
+kr_yellowtail_2016,Korean cabbage (kimchi),54,165,1,6
+kr_yellowtail_2016,Milk,53,165,2,6
+kr_choccake_busan_2018,3 Sep lunch: Diced radish kimchi,53,107,30,139
+kr_choccake_busan_2018,3 Sep dinner: Diced radish kimchi,25,47,58,199
+kr_choccake_busan_2018,4 Sep lunch: Rice with bean,81,219,2,27
+kr_choccake_busan_2018,4 Sep lunch: Abalone seaweed soup,70,173,13,73
+kr_choccake_busan_2018,4 Sep lunch: Braised pork and ripe kimchi,81,195,2,51
+kr_choccake_busan_2018,4 Sep lunch: Squid chive pancake,69,165,14,81
+kr_choccake_busan_2018,4 Sep lunch: Sesame leaves in soy sauce,65,157,18,89
+kr_choccake_busan_2018,4 Sep lunch: Chocolate cake,92,207,2,39
+fi_tortilla_schools_2023,Vegetable filling,557,1509,142,668
+fi_tortilla_schools_2023,Flour tortilla,710,2245,8,112
+fi_tortilla_schools_2023,Water,459,1225,202,699
+fi_tortilla_schools_2023,Pickled red onion,122,446,516,1484
+fi_tortilla_schools_2023,Milk,278,885,391,1090
+fi_tortilla_schools_2023,Tomato,398,1257,262,728
+fi_tortilla_schools_2023,Margarine,180,502,449,1326
+fi_tortilla_schools_2023,Iceberg lettuce,549,1615,117,350
+fi_tortilla_schools_2023,Crispbread,167,489,468,1351
+it_listeria_ham_2016,Day -2: Pasta with tomato sauce,128,229,22,54
+it_listeria_ham_2016,Day -2: Halibut,126,212,24,71
+it_listeria_ham_2016,Day -2: Courgettes,74,128,76,155
+it_listeria_ham_2016,Day -2: Bread,112,216,38,67
+it_listeria_ham_2016,Day -2: Fresh fruit,105,172,45,111
+it_listeria_ham_2016,Day -2: Water,143,266,7,17
+it_listeria_ham_2016,Day -1: Vegetables soup,119,153,24,48
+it_listeria_ham_2016,Day -1: Beef ham,132,158,11,43
+it_listeria_ham_2016,Day -1: Roasted potatoes,114,172,29,29
+it_listeria_ham_2016,Day -1: Bread,107,160,36,41
+it_listeria_ham_2016,Day -1: Fresh fruit,103,139,40,62
+it_listeria_ham_2016,Day -1: Water,139,194,4,7
+za_samp_school_2014,23 Oct: Rice,1,269,1,29
+za_samp_school_2014,23 Oct: Soya mince,1,269,1,29
+za_samp_school_2014,23 Oct: Fresh milk,1,298,0,1
+za_samp_school_2014,24 Oct: Samp,145,122,1,31
+za_samp_school_2014,24 Oct: Sugar beans,22,246,1,30
+tw_ice_norovirus_2015,French Fries,88,78,56,45
+tw_ice_norovirus_2015,Carbbage,22,24,122,99
+tw_ice_norovirus_2015,Water spinach,7,12,137,111
+tw_ice_norovirus_2015,Other vegetables,6,8,138,115
+tw_ice_norovirus_2015,Scramble eggs,64,54,80,69
+tw_ice_norovirus_2015,Pasta,97,87,47,36
+tw_ice_norovirus_2015,Tofu,9,10,135,113
+tw_ice_norovirus_2015,Toast,61,49,83,74
+tw_ice_norovirus_2015,Buns,30,32,101,104
+tw_ice_norovirus_2015,Other breads,1,8,130,128
+tw_ice_norovirus_2015,Pineapple,1,4,130,132
+tw_ice_norovirus_2015,Guava,9,9,135,114
+tw_ice_norovirus_2015,Other fruits,2,3,142,120
+tw_ice_norovirus_2015,Ham,23,11,121,112
+tw_ice_norovirus_2015,Sausage,15,10,129,113
+tw_ice_norovirus_2015,Orange juice,49,47,95,76
+tw_ice_norovirus_2015,Drinking water,19,24,120,104
+tw_ice_norovirus_2015,Iced lemon tea,34,18,106,109
+tw_ice_norovirus_2015,Iced milk tea,54,33,90,90
+tw_ice_norovirus_2015,Iced lemon tea or milk tea,86,45,58,78
+gh_canteen_water_2015,Water from container,2,0,59,93
+gh_canteen_water_2015,Egg,12,35,50,61
+gh_canteen_water_2015,Sachet water,59,93,2,0
+gh_canteen_water_2015,Shitor,52,74,10,22
+gh_canteen_water_2015,Pasta,36,44,26,52
+gh_canteen_water_2015,Waakye,62,96,0,0
+gh_canteen_water_2015,Gari,36,55,26,41
+gh_canteen_water_2015,Wele,4,6,58,90
+gh_canteen_water_2015,Salad,29,52,33,44
+gh_canteen_water_2015,Fish,14,29,48,67
+gh_canteen_water_2015,Meat,3,11,59,85
+gh_canteen_water_2015,Stew,25,35,37,61
+cn_well_shigella_2009,Boiled water,40,39,45,32
+cn_well_shigella_2009,Barreled purified water,42,49,43,22
+cn_well_shigella_2009,Untreated Well A water,40,10,45,61
+cn_well_shigella_2009,Untreated Well B water,10,8,75,63
+cn_well_shigella_2009,Green beans,49,29,36,42
+cn_well_shigella_2009,Potatoes,54,44,31,27
+cn_well_shigella_2009,Stir-fried cucumber,33,27,52,44
+cn_well_shigella_2009,Grass jelly,29,34,56,37
+cn_well_shigella_2009,Cold noodles,43,38,42,33
+es_camp_water_2017,30 Jan: Dry-cured ham with bread,25,17,8,4
+es_camp_water_2017,30 Jan: Bread with sausage,28,16,5,5
+es_camp_water_2017,30 Jan: Bread with chocolate,29,15,4,6
+es_camp_water_2017,30 Jan: Spaghetti,31,21,3,0
+es_camp_water_2017,30 Jan: Water from natural fountain near the Sanctuary,25,9,9,12
+es_camp_water_2017,30 Jan: Cod Nuggets,28,19,6,2
+es_camp_water_2017,30 Jan: Potatoes with mushrooms,32,18,2,3
+es_camp_water_2017,30 Jan: Fruit,24,16,10,5
+es_camp_water_2017,31 Jan: Chocolate milk,25,16,9,5
+es_camp_water_2017,31 Jan: Biscuits,24,13,9,8
+es_camp_water_2017,"31 Jan: Bread, butter and jam",23,11,10,10
+es_camp_water_2017,31 Jan: Lentils,32,21,3,0
+es_camp_water_2017,31 Jan: Pork tenderloin,33,21,2,0
+es_camp_water_2017,31 Jan: Yogurt,29,19,5,2
+es_camp_water_2017,31 Jan: Bread with cheese,25,10,10,11
+es_camp_water_2017,31 Jan: Beans,27,18,7,3
+es_camp_water_2017,31 Jan: Battered fish,26,15,8,6
+es_camp_water_2017,31 Jan: Aubergine,21,18,13,3
+es_camp_water_2017,31 Jan: Fruit,24,14,9,7
+kr_jeju_kindergarten_2021,Water: common drinking water (Barley tea),14,128,5,20
+kr_jeju_kindergarten_2021,2 Sep: Brown rice long gangjeong,19,131,0,25
+kr_jeju_kindergarten_2021,2 Sep: Soosoo rice,19,131,0,25
+kr_jeju_kindergarten_2021,2 Sep: Shrimp soup,19,140,0,16
+kr_jeju_kindergarten_2021,2 Sep: Mapa tofu,18,140,1,16
+kr_jeju_kindergarten_2021,2 Sep: Seasoned vegetables,19,139,0,17
+kr_jeju_kindergarten_2021,2 Sep: Radish kimchi,18,138,1,18
+kr_jeju_kindergarten_2021,2 Sep: Stir-fried Udon,19,135,0,21
+kr_jeju_kindergarten_2021,3 Sep: Banana,19,137,0,19
+kr_jeju_kindergarten_2021,3 Sep: Black rice,19,135,0,21
+kr_jeju_kindergarten_2021,3 Sep: Soy bean paste soup,19,140,0,16
+kr_jeju_kindergarten_2021,3 Sep: Pork bulgogi,19,140,0,16
+kr_jeju_kindergarten_2021,3 Sep: Seasoned cucumber onion,19,139,0,17
+kr_jeju_kindergarten_2021,3 Sep: Kimchi,18,138,1,18
+kr_jeju_kindergarten_2021,3 Sep: Rice cake slices/Plum tea,19,138,0,18
+kr_jeju_kindergarten_2021,6 Sep: Milk/Cereal,19,137,0,19
+kr_jeju_kindergarten_2021,6 Sep: Multigrain rice,19,144,0,12
+kr_jeju_kindergarten_2021,6 Sep: Beef radish soup,19,150,0,6
+kr_jeju_kindergarten_2021,6 Sep: Tuna egg roll,18,150,1,6
+kr_jeju_kindergarten_2021,6 Sep: Seasoned bean sprouts/Geobong,18,149,1,7
+kr_jeju_kindergarten_2021,6 Sep: Kimchi,19,149,0,7
+kr_jeju_kindergarten_2021,6 Sep: Steamed potato/Citrus juice,19,148,0,8
+kr_ehec_preschool_2020,11 Jun: Steamed rice with barley,99,88,0,0
+kr_ehec_preschool_2020,11 Jun: Dried pollack soup,98,85,1,3
+kr_ehec_preschool_2020,11 Jun: Spicy chicken stew,98,84,1,4
+kr_ehec_preschool_2020,11 Jun: Burdock root boiled in soy sauce,97,80,2,8
+kr_ehec_preschool_2020,11 Jun: Kimchi (made of radish),98,79,1,9
+kr_ehec_preschool_2020,11 Jun: Sliced paprika,98,72,1,16
+kr_ehec_preschool_2020,12 Jun: Steamed rice with beans,98,83,0,1
+kr_ehec_preschool_2020,12 Jun: Soybean Paste Soup with tofu and mushroom,98,79,0,5
+kr_ehec_preschool_2020,12 Jun: Beef bulgogi with vegetables,98,79,0,5
+kr_ehec_preschool_2020,12 Jun: Stir-fried potato with carrot,96,78,2,6
+kr_ehec_preschool_2020,12 Jun: Kimchi (made of cabbage),97,75,1,9
+kr_ehec_preschool_2020,12 Jun: Sliced apples,97,73,1,11
+kr_incheon_campylobacter_2009,1 Jul: Chicken soup with ginseng,83,607,6,85
+kr_incheon_campylobacter_2009,1 Jul: Leek and pumpkin panfried food,62,508,28,190
+kr_incheon_campylobacter_2009,1 Jul: Cuttlefish salad,75,546,15,151
+kr_incheon_campylobacter_2009,1 Jul: Radish kimchi,67,509,23,186
+kr_incheon_campylobacter_2009,1 Jul: Purified water,76,556,11,137
+kr_incheon_campylobacter_2009,2 Jul: Black boiled rice,85,653,5,36
+kr_incheon_campylobacter_2009,2 Jul: Spicy beef soup,82,606,8,89
+kr_incheon_campylobacter_2009,2 Jul: Pork and quail egg boiled down in soy,84,645,6,50
+kr_incheon_campylobacter_2009,2 Jul: Cham cooked potherb,59,490,31,205
+kr_incheon_campylobacter_2009,2 Jul: Korean cabbage kimchi,74,576,16,119
+kr_incheon_campylobacter_2009,2 Jul: Purified water,73,541,14,148
+kr_incheon_campylobacter_2009,3 Jul: Boiled barley rice,81,631,4,60
+kr_incheon_campylobacter_2009,3 Jul: Potato and hot pepper paste soup,67,550,18,146
+kr_incheon_campylobacter_2009,3 Jul: Grilled scabbard fish with curry,79,581,6,114
+kr_incheon_campylobacter_2009,3 Jul: Steamed sesame leaf,58,460,27,235
+kr_incheon_campylobacter_2009,3 Jul: Diced radish kimchi,67,557,18,138
+kr_incheon_campylobacter_2009,3 Jul: Yogurt,82,633,3,63
+kr_incheon_campylobacter_2009,3 Jul: Purified water,68,515,13,175
+kr_incheon_norovirus_2008,11 Jun: Rice,104,1281,0,17
+kr_incheon_norovirus_2008,11 Jun: Curried pumpkin,99,1189,5,118
+kr_incheon_norovirus_2008,11 Jun: Cucumber-crown daisy salad,99,999,10,291
+kr_incheon_norovirus_2008,11 Jun: Fresh cabbage mix,98,1083,8,207
+kr_incheon_norovirus_2008,11 Jun: Apple pie,96,1193,11,127
+kr_incheon_norovirus_2008,11 Jun: Yogurt,106,1281,3,48
+kr_incheon_norovirus_2008,11 Jun: Milk,60,743,45,512
+kr_incheon_norovirus_2008,12 Jun: Kidney bean rice,103,1212,3,61
+kr_incheon_norovirus_2008,12 Jun: Spinach toenjang soup,93,1082,12,208
+kr_incheon_norovirus_2008,12 Jun: Steamed pork rib,101,1205,5,92
+kr_incheon_norovirus_2008,12 Jun: Dried radish salad,92,959,9,304
+kr_incheon_norovirus_2008,12 Jun: Young radish kimchi,98,1119,6,182
+kr_incheon_norovirus_2008,12 Jun: Sesame doughnut,100,1177,6,113
+kr_incheon_norovirus_2008,12 Jun: Milk,55,627,40,438
+kr_incheon_norovirus_2008,13 Jun: Boiled barley,105,1258,1,30
+kr_incheon_norovirus_2008,13 Jun: Hot shredded beef soup,98,1120,9,158
+kr_incheon_norovirus_2008,13 Jun: Boiled mackerels and potatoes,88,978,18,317
+kr_incheon_norovirus_2008,13 Jun: Pizza and rice cake with hot seasoning,101,1206,7,99
+kr_incheon_norovirus_2008,13 Jun: Cubed radish kimchi,102,1159,6,140
+kr_incheon_norovirus_2008,13 Jun: Milk,54,662,42,470
+kr_epec_elementary_2018,25 Jun: School cafeteria water,10,77,3,16
+kr_epec_elementary_2018,25 Jun: Purified water,11,82,2,11
+kr_epec_elementary_2018,25 Jun: Black rice,11,86,2,7
+kr_epec_elementary_2018,25 Jun: Soybean Paste Stew,10,77,3,16
+kr_epec_elementary_2018,25 Jun: Apricot ade,10,62,3,31
+kr_epec_elementary_2018,"25 Jun: Pork Belly, pepper paste and Bulgogi",9,73,4,20
+kr_epec_elementary_2018,25 Jun: Lettuce Wrap with Ssamjang,11,85,2,8
+kr_epec_elementary_2018,25 Jun: Radish with soybean paste,9,84,4,9
+kr_epec_elementary_2018,25 Jun: Milk,11,78,2,15
+kr_epec_elementary_2018,26 Jun: School cafeteria water,11,80,2,13
+kr_epec_elementary_2018,26 Jun: Purified water,11,75,2,18
+kr_epec_elementary_2018,26 Jun: Pork barbecue,11,69,2,24
+kr_epec_elementary_2018,26 Jun: Grilled Tofu with Egg,10,66,3,27
+kr_epec_elementary_2018,26 Jun: Seasoned green onion and lettuce,11,60,2,33
+kr_epec_elementary_2018,26 Jun: Beef Seaweed Soup,11,85,2,8
+kr_epec_elementary_2018,26 Jun: Ice mango,10,86,3,7
+kr_epec_elementary_2018,26 Jun: Nutrition Rice,11,84,2,9
+kr_epec_elementary_2018,26 Jun: Milk,9,64,4,29
+kr_epec_elementary_2018,27 Jun: School cafeteria water,11,82,2,11
+kr_epec_elementary_2018,27 Jun: Purified water,11,84,2,9
+kr_epec_elementary_2018,27 Jun: Riceballs with Dried Seaweed,11,78,2,15
+kr_epec_elementary_2018,27 Jun: Fried dumplings with vegetables in spicy sauce,10,56,3,37
+kr_epec_elementary_2018,27 Jun: boiled egg,9,71,4,22
+kr_epec_elementary_2018,27 Jun: Watermelon,10,81,3,12
+kr_epec_elementary_2018,27 Jun: Cold Buckwheat Noodles with radish,9,81,4,12
+kr_epec_elementary_2018,27 Jun: Cucumber chili with ssamjang,11,47,2,46
+kr_epec_elementary_2018,27 Jun: Milk,9,81,4,12
+kr_epec_elementary_2018,28 Jun: School cafeteria water,12,85,1,8
+kr_epec_elementary_2018,28 Jun: Purified water,12,88,1,5
+kr_epec_elementary_2018,28 Jun: Barley Rice,10,78,3,15
+kr_epec_elementary_2018,28 Jun: Soybean paste soup with dried radish leaves,10,78,3,15
+kr_epec_elementary_2018,28 Jun: Drinking ice,10,86,3,7
+kr_epec_elementary_2018,28 Jun: Beef quail roe stew,11,80,2,13
+kr_epec_elementary_2018,28 Jun: Seasoned cucumber and chives,12,48,1,45
+kr_epec_elementary_2018,28 Jun: Milk,10,88,3,5
+kr_epec_elementary_2018,28 Jun: Braised eel,11,86,2,7
+kr_epec_elementary_2018,29 Jun: School cafeteria water,10,75,3,18
+kr_epec_elementary_2018,29 Jun: Purified water,11,84,2,9
+kr_epec_elementary_2018,29 Jun: Short Rib Soup,10,85,3,8
+kr_epec_elementary_2018,29 Jun: Turmeric Rice,12,84,1,9
+kr_epec_elementary_2018,29 Jun: Steamed sesame leaves,12,84,1,9
+kr_epec_elementary_2018,29 Jun: Melon,11,89,2,4
+kr_epec_elementary_2018,29 Jun: Mushroom pancake,11,86,2,7
+kr_epec_elementary_2018,29 Jun: Milk,11,86,2,7
+kr_epec_elementary_2018,29 Jun: Stir-fried Pork with tomato,11,78,2,15
+kr_norovirus_kindergarten_2022,Milk,23,62,4,22
+kr_norovirus_kindergarten_2022,Sticky corn rice,27,78,1,8
+kr_norovirus_kindergarten_2022,Dried shrimp and Chinese cabbage soup,26,72,2,12
+kr_norovirus_kindergarten_2022,Soybean sprouts bulgogi,20,66,7,19
+kr_norovirus_kindergarten_2022,Stir-fried dried anchovies with green chili peppers,16,56,12,29
+kr_norovirus_kindergarten_2022,Cabbage kimchi,15,48,13,36
+kr_norovirus_kindergarten_2022,Mandarin,24,76,4,10
+kr_norovirus_kindergarten_2022,Apple pancakes,21,51,7,35
+kr_norovirus_kindergarten_2022,High calcium milk,21,51,7,35
+se_sapovirus_schools_2016,20 Apr: Pasta,174,213,10,27
+se_sapovirus_schools_2016,20 Apr: Minced meat sauce,157,190,20,46
+se_sapovirus_schools_2016,20 Apr: Vegetarian sauce,13,18,122,161
+se_sapovirus_schools_2016,20 Apr: Mixed salad,48,23,76,150
+se_sapovirus_schools_2016,20 Apr: Green lettuce,53,54,81,134
+se_sapovirus_schools_2016,20 Apr: Tomatoes,77,63,58,126
+se_sapovirus_schools_2016,20 Apr: Cucumber,112,119,38,74
+se_sapovirus_schools_2016,20 Apr: Mixed beans,41,15,91,164
+se_sapovirus_schools_2016,20 Apr: Carrots,64,65,72,116
+se_sapovirus_schools_2016,20 Apr: Haricots verts,37,15,89,163
+se_sapovirus_schools_2016,21 Apr: Chicken curry,147,176,29,55
+se_sapovirus_schools_2016,21 Apr: Samosas,17,27,116,147
+se_sapovirus_schools_2016,21 Apr: Rice,151,192,27,37
+se_sapovirus_schools_2016,21 Apr: Garlic sauce,23,32,106,141
+se_sapovirus_schools_2016,21 Apr: Green lettuce,58,56,85,136
+se_sapovirus_schools_2016,21 Apr: Tomatoes,68,62,70,125
+se_sapovirus_schools_2016,21 Apr: Carrots,45,47,90,137
+se_sapovirus_schools_2016,21 Apr: Cucumber,96,116,53,75
+se_sapovirus_schools_2016,21 Apr: Mixed vegetables,27,11,108,167
+se_sapovirus_schools_2016,21 Apr: Peas,37,33,100,149
+se_sapovirus_schools_2016,21 Apr: Pears,24,32,106,145
+se_sapovirus_schools_2016,21 Apr: Mushrooms,31,20,107,166
+se_sapovirus_schools_2016,22 Apr: Broccoli soup,83,80,91,128
+se_sapovirus_schools_2016,22 Apr: Pancakes,156,223,34,34
+se_sapovirus_schools_2016,22 Apr: Strawberry jam,138,204,45,45
+se_sapovirus_schools_2016,22 Apr: Green lettuce,32,34,120,159
+se_sapovirus_schools_2016,22 Apr: Tomatoes,46,40,101,154
+se_sapovirus_schools_2016,22 Apr: Carrots,60,70,93,125
+se_sapovirus_schools_2016,22 Apr: Cucumber,69,82,85,118
+se_sapovirus_schools_2016,22 Apr: Cauliflower,16,13,129,172
+se_sapovirus_schools_2016,22 Apr: Baby corn,29,41,117,149
+se_sapovirus_schools_2016,22 Apr: Mushrooms,27,18,122,172
+my_boarding_2021,20 Nov breakfast: Rice cubes,150,161,2,39
+my_boarding_2021,20 Nov breakfast: Beef rendang,150,157,2,43
+my_boarding_2021,20 Nov breakfast: Peanut gravy,148,140,4,60
+my_boarding_2021,20 Nov breakfast: Malted chocolate drink,147,129,5,71
+my_boarding_2021,20 Nov lunch: White rice,151,188,1,12
+my_boarding_2021,20 Nov lunch: Fried spicy stuffed torpedo scad,151,187,1,13
+my_boarding_2021,20 Nov lunch: Turmeric fried prawns,150,181,2,19
+my_boarding_2021,20 Nov lunch: Cabbage cooked in coconut broth,150,179,2,21
+my_boarding_2021,20 Nov dinner: White rice,151,177,1,23
+my_boarding_2021,20 Nov dinner: Chicken curry,151,177,1,23
+my_boarding_2021,20 Nov dinner: Stir fry vegetables,149,170,2,30
+my_boarding_2021,20 Nov dinner: Red apple,146,170,6,30
+my_boarding_2021,20 Nov dinner: Plain water,150,170,2,30
+my_boarding_2021,21 Nov breakfast: Vermicelli,150,163,2,37
+my_boarding_2021,21 Nov breakfast: Spicy soy sauce,150,163,2,37
+my_boarding_2021,21 Nov breakfast: Malted drinks,147,150,5,50
+in_tibetan_school_2006,Wheat flour cakes,5,6,111,110
+in_tibetan_school_2006,Cabbage,9,10,107,106
+in_tibetan_school_2006,Noodles purchased outside,7,8,109,108
+in_tibetan_school_2006,Beef purchased outside,89,17,27,99
+in_tibetan_school_2006,Drinking school water supply,79,26,37,90
+in_tibetan_school_2006,Drinking government water supply,65,26,51,90
+it_tuscany_norovirus_2024,Tomato pasta,43,38,2,2
+it_tuscany_norovirus_2024,Roast meat,38,27,6,12
+it_tuscany_norovirus_2024,Roasted potatoes,41,36,3,2
+it_tuscany_norovirus_2024,Tiramisu,32,25,11,13
+it_tuscany_norovirus_2024,Cream and ham pasta,41,32,4,8
+it_tuscany_norovirus_2024,Veal escalope in tomato sauce,29,22,16,17
+it_tuscany_norovirus_2024,Peas,21,13,23,26
+it_tuscany_norovirus_2024,Chocolate cake,24,16,20,23
+au_unicollege_pate_2013,Cold canapes,36,95,20,84
+au_unicollege_pate_2013,Hot canapes,19,56,37,123
+au_unicollege_pate_2013,Chicken liver pate with port wine jelly and crostini,44,74,12,105
+au_unicollege_pate_2013,Baby beet salad with micro herbs and feta,19,99,37,80
+au_unicollege_pate_2013,Spatchcock with Dutch carrots and red wine jus,31,80,25,99
+au_unicollege_pate_2013,Moroccan lamb on rosti with onion jam and glaze,36,101,20,78
+au_unicollege_pate_2013,Vegetarian main meal option,2,13,54,166
+au_unicollege_pate_2013,Rose brulee with biscotti,30,77,26,102
+au_unicollege_pate_2013,Chocolate marquise with raspberry,33,102,23,77
+kr_training_ship_2023,2 Sep breakfast: Salted fish,4,3,37,111
+kr_training_ship_2023,2 Sep breakfast: Dried radish,3,2,38,112
+kr_training_ship_2023,4 Sep dinner: Rice,36,75,5,39
+kr_training_ship_2023,4 Sep dinner: Boneless chicken,36,76,5,38
+kr_training_ship_2023,4 Sep dinner: Spicy beef soup,34,73,7,41
+kr_training_ship_2023,4 Sep dinner: Tofu,33,64,8,50
+kr_training_ship_2023,5 Sep night snack: Cup noodles,34,51,7,63
+kr_training_ship_2023,6 Sep dinner: Rice,37,71,6,41
+kr_training_ship_2023,6 Sep dinner: Hamburger steak,36,66,6,47
+kr_training_ship_2023,6 Sep dinner: Frank sausage,35,63,7,50
+kr_training_ship_2023,6 Sep dinner: Beef soup,35,69,8,43
+kr_kimchi_workplace_2024,Breakfast: White rice,3,1,71,30
+kr_kimchi_workplace_2024,Breakfast: Multigrain rice,5,1,69,30
+kr_kimchi_workplace_2024,Breakfast: Soft tofu stew,9,2,66,29
+kr_kimchi_workplace_2024,Breakfast: Hamburger steak,10,3,65,29
+kr_kimchi_workplace_2024,Breakfast: Seaweed salad,6,2,69,30
+kr_kimchi_workplace_2024,Breakfast: Kimchi,8,3,67,29
+kr_kimchi_workplace_2024,Breakfast: Scrambled eggs,11,4,64,28
+kr_kimchi_workplace_2024,Breakfast: Cereal and milk,4,1,71,31
+kr_kimchi_workplace_2024,Breakfast: Salad,9,3,66,29
+kr_kimchi_workplace_2024,Breakfast: Toast,1,0,74,32
+kr_kimchi_workplace_2024,Breakfast: Yogurt,3,1,72,31
+kr_kimchi_workplace_2024,Breakfast: Scorched-rice water,2,0,73,32
+kr_kimchi_workplace_2024,Breakfast: Water (first-floor dispenser),9,4,66,28
+kr_kimchi_workplace_2024,Breakfast: Water (second-floor dispenser),0,0,75,32
+kr_kimchi_workplace_2024,Lunch: Egg fried rice,59,14,15,17
+kr_kimchi_workplace_2024,Lunch: Spicy hotpot,56,16,18,15
+kr_kimchi_workplace_2024,Lunch: Spicy garlic shrimp,57,16,17,15
+kr_kimchi_workplace_2024,Lunch: Cold jellyfish and vegetable salad (yangjangpi),48,16,27,16
+kr_kimchi_workplace_2024,Lunch: Zha cai salad,46,12,29,20
+kr_kimchi_workplace_2024,Lunch: Kimchi,57,10,18,21
+kr_kimchi_workplace_2024,Lunch: Green salad,28,8,47,24
+kr_kimchi_workplace_2024,Lunch: Scorched-rice water,5,1,70,31
+kr_kimchi_workplace_2024,Lunch: Water (first-floor dispenser),34,12,41,20
+kr_kimchi_workplace_2024,Lunch: Water (second-floor dispenser),13,0,62,32
+kr_kimchi_workplace_2024,Dinner: White rice,6,3,67,28
+kr_kimchi_workplace_2024,Dinner: Multigrain rice,6,5,67,26
+kr_kimchi_workplace_2024,Dinner: Soybean stew,12,7,63,25
+kr_kimchi_workplace_2024,Dinner: Stir-fried squid,13,8,62,24
+kr_kimchi_workplace_2024,Dinner: Buckwheat crepes with soy sauce,12,8,63,24
+kr_kimchi_workplace_2024,Dinner: Bean sprouts and water dropwort,13,8,62,24
+kr_kimchi_workplace_2024,Dinner: Kimchi,11,6,63,25
+kr_kimchi_workplace_2024,Dinner: Green salad,8,5,67,26
+kr_kimchi_workplace_2024,Dinner: Water (first-floor dispenser),10,5,65,26
+kr_kimchi_workplace_2024,Dinner: Water (second-floor dispenser),2,0,72,32
+kr_kimchi_workplace_2024,Dinner: Pork cutlet salad (packaged),0,1,75,31
+kr_kimchi_workplace_2024,Dinner: Chicken breast salad (packaged),0,1,75,31
+kr_kimchi_workplace_2024,Dinner: Tofu salad (packaged),1,0,74,32
+it_pasta_salad_2017,Pasta salad,26,10,0,0
+it_pasta_salad_2017,Carrots,11,5,15,5
+it_pasta_salad_2017,Ham,21,8,5,2
+it_pasta_salad_2017,Loin,18,7,8,3
+it_pasta_salad_2017,Salami,22,9,4,1
+fr_chili_pha_2018,Mexican salad with rice,1,0,91,113
+fr_chili_pha_2018,Celery remoulade,3,4,89,109
+fr_chili_pha_2018,Grated carrots,4,12,88,101
+fr_chili_pha_2018,Green bean salad,2,5,90,108
+fr_chili_pha_2018,Mushroom salad,3,3,89,110
+fr_chili_pha_2018,Pasta salad with parsley,1,2,91,111
+fr_chili_pha_2018,Rabbit pâté,4,0,88,113
+fr_chili_pha_2018,Cured ham,1,6,91,107
+fr_chili_pha_2018,Boiled eggs with mayonnaise,4,8,88,105
+fr_chili_pha_2018,Guacamole/surimi verrines,6,2,86,111
+fr_chili_pha_2018,Avocado salad,1,0,91,113
+fr_chili_pha_2018,Chili con carne,83,26,9,87
+fr_chili_pha_2018,Chili sin carne (vegetarian chili),2,0,90,113
+fr_chili_pha_2018,Pan-fried corn and red kidney beans,32,13,60,100
+fr_chili_pha_2018,Mexican pan-fried vegetables,8,5,84,108
+fr_chili_pha_2018,Fish of the day,0,8,92,105
+fr_chili_pha_2018,Hake fish,0,1,92,112
+fr_chili_pha_2018,Boiled ham,0,1,92,112
+fr_chili_pha_2018,Baked ham,2,2,90,111
+fr_chili_pha_2018,Hamburger,0,8,92,105
+fr_chili_pha_2018,Butcher’s minced steak,0,9,92,104
+fr_chili_pha_2018,T-bone steak,0,2,92,111
+fr_chili_pha_2018,Ribs,2,12,90,101
+fr_chili_pha_2018,Poultry cutlet,0,6,92,107
+fr_chili_pha_2018,Sliced poultry,1,1,91,112
+fr_chili_pha_2018,Bacon pizza,0,7,92,106
+fr_chili_pha_2018,Pasta recipe 1,0,12,92,101
+fr_chili_pha_2018,Pasta recipe 2,3,6,89,107
+fr_chili_pha_2018,Parsleyed courgettes,6,8,86,105
+fr_chili_pha_2018,French fries,8,29,84,84
+fr_chili_pha_2018,Boiled rice,30,25,62,88
+cn_duck_canteen_2013,roasted duck,88,34,11,21
+cn_duck_canteen_2013,fried long bean,85,43,13,12
+cn_duck_canteen_2013,braised tofu,78,39,19,15
+cn_duck_canteen_2013,Lettuces,82,43,16,12
+cn_duck_canteen_2013,green radish soup,57,38,31,11
+cn_duck_canteen_2013,sour bean,39,15,54,38
+cn_duck_canteen_2013,salted green radish,11,3,78,50
+zw_beef_stew_2012,Beef stew,51,11,7,29
+zw_beef_stew_2012,Sadza,51,23,7,17
+zw_beef_stew_2012,Vegetables,37,16,21,24
+zw_beef_stew_2012,Tape water,38,21,20,19
+zw_beef_stew_2012,Rice,1,7,56,31
+zw_beef_stew_2012,Salads,1,4,56,34
+kr_police_campylobacter_2017,Steamed rice with millet,45,135,7,69
+kr_police_campylobacter_2017,Half-cut chicken soup,50,153,4,60
+kr_police_campylobacter_2017,Oven-baked chicken,42,131,13,72
+kr_police_campylobacter_2017,Radish kimchi,32,72,14,102
+kr_police_campylobacter_2017,Watermelon,46,121,4,79
+dk_microsporidia_2020,4 Nov: Fish and rolled sausage sandwiches,10,18,23,74
+dk_microsporidia_2020,4 Nov: Egg/shrimp and corned beef sandwiches,19,13,14,72
+dk_microsporidia_2020,4 Nov: Fish and roast beef sandwiches,9,25,21,63
+dk_microsporidia_2020,4 Nov: Potato and roast beef sandwiches,4,10,27,79
+dk_microsporidia_2020,4 Nov: Avocado/tomato salad,1,2,34,92
+dk_microsporidia_2020,4 Nov: Iceberg salad,4,6,31,81
+dk_microsporidia_2020,4 Nov: Noodle salad,7,19,28,69
+dk_microsporidia_2020,4 Nov: Carrot and raisin salad,10,18,22,66
+dk_microsporidia_2020,5 Nov: Cod roe sandwich,3,10,29,77
+dk_microsporidia_2020,5 Nov: Ham and cheese sandwich,16,27,15,62
+dk_microsporidia_2020,5 Nov: Smoked turkey sandwich,5,14,24,70
+dk_microsporidia_2020,5 Nov: Pastrami sandwich,6,9,23,80
+dk_microsporidia_2020,5 Nov: Broccoli salad,7,17,21,66
+dk_microsporidia_2020,5 Nov: Baked vegetables salad,3,6,25,82
+dk_microsporidia_2020,5 Nov: Pumpkin hummus,4,4,26,82
+dk_microsporidia_2020,5 Nov: Green salad,3,7,25,75
+dk_microsporidia_2020,6 Nov: Pâté tapas,16,40,8,38
+dk_microsporidia_2020,6 Nov: Pasta salad,4,10,17,64
+dk_microsporidia_2020,6 Nov: Baked vegetables salad,4,4,17,70
+dk_microsporidia_2020,6 Nov: Pineapple salad,7,13,15,60
+dk_microsporidia_2020,6 Nov: Chocolate cake,16,27,9,50
+dk_microsporidia_2020,Tap water (during the 2 weeks),44,94,5,38
+de_military_salad_2009,Salad bar,9,41,2,54
+de_military_salad_2009,Potatoes,1,38,10,47
+de_military_salad_2009,Schnitzel,1,48,10,41
+de_military_salad_2009,Pasta,8,40,3,52
+de_military_salad_2009,Fish,2,5,9,81
+de_military_salad_2009,Vegetables,1,25,10,58
+de_military_salad_2009,Yoghurt,0,17,11,67
+zw_chicken_training_2014,Sadza,35,13,18,8
+zw_chicken_training_2014,Rice,34,13,19,8
+zw_chicken_training_2014,Stewed chicken,47,9,6,12
+zw_chicken_training_2014,Roasted chicken,23,13,30,8
+zw_chicken_training_2014,Green beans,19,8,34,13
+zw_chicken_training_2014,Green veg.,31,14,22,7
+zw_chicken_training_2014,Carrots,14,6,39,15
+zw_chicken_training_2014,Cabbage,21,7,32,14
+zw_chicken_training_2014,Jelly,25,11,28,10
+zw_chicken_training_2014,Fruit cocktail,10,4,43,17
+zw_chicken_training_2014,Custard,28,10,25,11
+zw_chicken_training_2014,Ice cream,21,7,32,14
+zw_chicken_training_2014,Bottled water,43,21,10,0
+zw_chicken_training_2014,Municipal water,5,3,48,18
+si_french_salad_2012,French salad,102,18,2,16
+si_french_salad_2012,Chicken pane,94,17,10,17
+si_french_salad_2012,Vale stake,4,6,100,28
+si_french_salad_2012,Roasted potatoes,1,7,103,27
+si_french_salad_2012,Green salad,0,7,104,27
+si_french_salad_2012,Vegetable soup,0,3,104,31
+si_french_salad_2012,Cheese dumplings,0,6,104,28
+it_firebrigade_eiec_2012,12 Apr: Beet greens,16,0,32,16
+it_firebrigade_eiec_2012,13 Apr: Green beans,19,1,36,20
+it_firebrigade_eiec_2012,13 Apr: Potatoes,17,1,38,20
+it_firebrigade_eiec_2012,13 Apr: Peppers,8,0,47,21
+it_firebrigade_eiec_2012,13 Apr: Beet greens,7,0,48,21
+it_firebrigade_eiec_2012,14 Apr: Peppers,5,0,10,4
+it_firebrigade_eiec_2012,14 Apr: Potatoes,4,0,11,4
+us_juvenile_hall_1995,Turkey,49,15,4,14
+us_juvenile_hall_1995,Bread,36,13,15,16
+us_juvenile_hall_1995,Potatoes,46,17,6,12
+us_juvenile_hall_1995,Gravy,48,16,5,13
+us_juvenile_hall_1995,Vegetables,25,8,27,21
+us_juvenile_hall_1995,Salad,28,12,23,17
+us_juvenile_hall_1995,Dressing,28,10,23,18
+us_juvenile_hall_1995,Melon,17,3,30,23
+us_juvenile_hall_1995,Milk,31,8,19,20
+us_juvenile_hall_1995,Water,13,3,33,23
+th_phayao_funeral_2025,Red pork with rice,188,69,0,54
+th_phayao_funeral_2025,Rice,174,59,3,64
+th_phayao_funeral_2025,Red pork,156,58,21,65
+th_phayao_funeral_2025,Chinese sausage,165,52,12,71
+th_phayao_funeral_2025,Sauce,166,54,11,69
+th_phayao_funeral_2025,Cucumber,145,42,32,81
+th_phayao_funeral_2025,Boiled egg,162,47,15,76
+th_phayao_funeral_2025,Coriander,98,37,79,86
+th_phayao_funeral_2025,Drinking yogurt,59,27,129,96
+th_phayao_funeral_2025,Drinking water (bottle),132,79,56,44
+th_phayao_funeral_2025,Drinking water (cup),29,17,159,106
+th_phayao_funeral_2025,Ice cream,69,34,119,89
+th_lampang_funeral_2022,Pork,130,16,2,80
+th_lampang_funeral_2022,Rice,130,17,2,79
+th_lampang_funeral_2022,Steamed egg,114,16,18,80
+th_lampang_funeral_2022,Cucumber,90,9,42,87
+th_lampang_funeral_2022,Gravy,111,14,21,82
+th_lampang_funeral_2022,Dipping sauce,95,12,37,84
+th_lampang_funeral_2022,Ice-cream,85,13,47,83
+th_lampang_funeral_2022,Water bottle,100,19,32,77
+th_lampang_funeral_2022,Steamed pork,9,1,123,95
+th_lampang_funeral_2022,Bok choy soup,10,2,122,94
+th_pattaya_meeting_2022,Lunch: Stewed pork leg with kale,14,22,0,5
+th_pattaya_meeting_2022,Lunch: Green curry with chicken,11,10,3,18
+th_pattaya_meeting_2022,Lunch: Tomyum kung,13,18,2,11
+th_pattaya_meeting_2022,Lunch: Stir-fried vegetables with oyster sauce,11,16,3,11
+th_pattaya_meeting_2022,Lunch: Stir-fried pork with red curry,7,14,7,13
+th_pattaya_meeting_2022,Lunch: Papaya salad,7,17,8,11
+th_pattaya_meeting_2022,Lunch: Fish cake,8,23,6,6
+th_pattaya_meeting_2022,Dinner: Shrimp dip and vegetables,10,9,5,19
+th_pattaya_meeting_2022,Dinner: Stir-fried broccoli with oyster sauce,9,16,3,12
+th_pattaya_meeting_2022,Dinner: Spicy pork soup,10,13,5,15
+th_pattaya_meeting_2022,Dinner: Spicy pork salad,10,18,4,10
+th_pattaya_meeting_2022,Dinner: Stir-fried beef with black pepper,5,8,9,19
+th_pattaya_meeting_2022,Dinner: Roasted duck with red curry,8,15,7,14
+th_pattaya_meeting_2022,Dinner: Stir-fried chicken with red curry,1,4,10,23
+th_pattaya_meeting_2022,Snacks: Fruit,9,13,4,15
+th_pattaya_meeting_2022,Snacks: Salmon quiche,6,6,9,21
+th_pattaya_meeting_2022,Snacks: Chicken satay,11,29,4,10
+th_pattaya_meeting_2022,Snacks: Tiramisu,7,11,8,17
+th_pattaya_meeting_2022,Snacks: Shrimp dumplings,9,16,6,13
+th_pattaya_meeting_2022,Snacks: Fruit tart,9,17,6,12
+th_pattaya_meeting_2022,Snacks: Opera cake,5,9,9,15
+th_pattaya_meeting_2022,Snacks: Sweet water chestnuts,7,17,7,12
+th_pattaya_meeting_2022,Snacks: White chocolate eclair,4,12,11,17
+th_songkhla_seminar1_2019,26 Apr: Spicy seafood salad,73,18,17,30
+th_songkhla_seminar1_2019,26 Apr: Shrimp in sauce,77,24,16,24
+th_songkhla_seminar1_2019,26 Apr: Roast duck with vegetables,62,18,30,30
+th_songkhla_seminar1_2019,26 Apr: Fried squid,52,18,44,30
+th_songkhla_seminar1_2019,26 Apr: Fried mixed vegetables,25,8,65,40
+th_songkhla_seminar1_2019,26 Apr: Chicken in sour soup,73,33,23,15
+th_songkhla_seminar1_2019,26 Apr: Candied pumpkin,37,12,55,36
+th_songkhla_seminar1_2019,27 Apr: Eclairs,32,13,59,35
+th_songkhla_seminar1_2019,27 Apr: Fried mushroom with shrimp,54,19,37,29
+th_songkhla_seminar1_2019,27 Apr: Fried snapper with celery,47,15,45,33
+th_songkhla_seminar1_2019,27 Apr: Fried anise with shrimp,24,6,66,42
+th_songkhla_seminar1_2019,27 Apr: Chicken in sour soup,72,33,24,15
+th_songkhla_seminar2_2019,Water in a cooler,106,41,32,23
+th_songkhla_seminar2_2019,Juice,55,22,83,41
+th_songkhla_seminar2_2019,8 May: Steamed dumpling,53,29,14,8
+th_songkhla_seminar2_2019,8 May: Omelet,130,56,11,8
+th_songkhla_seminar2_2019,8 May: Sour soup with fish,43,27,25,10
+th_songkhla_seminar2_2019,8 May dinner: Spicy seafood salad,119,53,21,11
+th_songkhla_seminar2_2019,8 May dinner: Roasted duck,124,48,16,16
+th_songkhla_seminar2_2019,8 May dinner: Fried squid,105,42,35,22
+th_songkhla_seminar2_2019,8 May dinner: Shrimp in sauce,122,54,18,10
+th_songkhla_seminar2_2019,8 May dinner: Fried mixed vegetables,98,35,42,29
+th_songkhla_seminar2_2019,8 May dinner: Thai dessert,107,44,33,20
+th_songkhla_seminar2_2019,9 May: Boiled egg,89,43,46,20
+th_songkhla_seminar2_2019,9 May: Chicken in sour soup,115,50,20,13
+th_songkhla_seminar2_2019,9 May: Fried lettuce,104,40,31,23
+th_songkhla_seminar2_2019,9 May: Mixed fruit,107,51,28,12
+th_army_camp_2009,12 Oct lunch: Bean noodle soup,250,189,1,5
+th_army_camp_2009,12 Oct dinner: Green chicken curry in coconut milk,250,189,1,5
+th_army_camp_2009,14 Oct breakfast: Vegetable and pork soup,218,186,3,8
+us_perlo_military_2012,Perlo,21,5,1,6
+us_perlo_military_2012,Chicken wings,17,11,5,0
+us_perlo_military_2012,Green beans with potatoes,11,3,11,8
+us_perlo_military_2012,Pulled pork,17,8,5,3
+us_perlo_military_2012,Chocolate-covered strawberries,4,4,18,7
+us_perlo_military_2012,Cake,7,6,15,5
+it_chantilly_2015,Italian starter buffet,8,5,16,13
+it_chantilly_2015,Pasta alla boscaiola,15,7,9,11
+it_chantilly_2015,Pasta with sheep cheese sauce,7,7,17,11
+it_chantilly_2015,Pork skewers,6,6,18,12
+it_chantilly_2015,Beef steak,17,9,7,9
+it_chantilly_2015,Raw and cooked vegetables,14,13,10,5
+it_chantilly_2015,Chantilly cream dessert,22,13,2,5
+us_wedding_fruit_2015,Beef tips,23,31,0,2
+us_wedding_fruit_2015,Coleslaw,9,10,12,23
+us_wedding_fruit_2015,Corn,16,19,7,13
+us_wedding_fruit_2015,Dinner rolls,17,20,2,11
+us_wedding_fruit_2015,Fruit salad,20,18,3,15
+us_wedding_fruit_2015,Green beans,15,14,7,18
+us_wedding_fruit_2015,Mashed potatoes,21,29,2,4
+us_wedding_fruit_2015,Pasta,9,10,11,22
+us_wedding_fruit_2015,Carrot cake,14,6,9,27
+us_wedding_fruit_2015,Chocolate cake,11,17,12,16
+us_wedding_fruit_2015,Lemon poppyseed cake,7,2,15,30
+us_wedding_fruit_2015,Vanilla cake,6,9,15,23
+kz_honey_cake_2022,Honey cake,59,9,7,63
+kz_honey_cake_2022,Beshbarmak,32,57,34,15
+kz_honey_cake_2022,Samsa,17,42,49,30
+kz_honey_cake_2022,Chicken roll,12,28,54,44
+kz_honey_cake_2022,Liver cake,22,26,44,46
+kz_honey_cake_2022,Salad w/ beef & soy sauce,22,32,44,40
+kz_honey_cake_2022,"Salad w/ mayonnaise, chicken, & egg",25,38,41,34
+kz_honey_cake_2022,Chicken kebab,17,30,49,42
+kr_gyeongju_panfried_2009,Pan-fried foods,30,0,1,3
+kr_gyeongju_panfried_2009,Rice cakes,13,3,18,0
+kr_gyeongju_panfried_2009,Melon,10,0,21,3
+kr_gyeongju_panfried_2009,Yellow melon,10,0,21,3
+cn_ship_nitrite_2024,Pickled crab,5,4,1,1
+cn_ship_nitrite_2024,Grilled shrimp,5,5,1,0
+cn_ship_nitrite_2024,Marinated goose meat,5,3,1,2
+cn_ship_nitrite_2024,Asparagus lettuce,6,5,0,0
+cn_ship_nitrite_2024,Bean sprout,5,4,1,1
+cn_ship_nitrite_2024,Vegetable and tofu soup,6,1,0,4
+cn_ship_nitrite_2024,Bayberry wine,3,3,3,2
+gh_oyibi_stew_2023,Waakye,55,2,2,0
+gh_oyibi_stew_2023,Stew,53,2,4,0
+gh_oyibi_stew_2023,Plantain,4,1,53,1
+ug_datura_csb_2019,CSB +,89,45,2,75
+ug_datura_csb_2019,CSB + +,1,7,90,113
+ug_datura_csb_2019,Sugar,51,16,40,104
+ug_datura_csb_2019,Cooking oil,41,11,50,109
+ug_datura_csb_2019,Other foods,90,118,1,2
+fi_rocket_stec_2016,Rustic bread,11,0,7,7
+fi_rocket_stec_2016,Lettuce with melon,27,7,1,4
+fi_rocket_stec_2016,Chicken fillet in oil with fresh herbs including rocket (event site 1),25,7,1,4
+fi_rocket_stec_2016,Chicken fillet in oil with fresh herbs including rocket (event site 2),23,7,1,9
+fi_rocket_stec_2016,Lime raw spiced salmon,21,10,2,7
+fi_rocket_stec_2016,Hummus,12,9,3,12
+fi_tomato_salmonella_2021,Chocolate cake,3,0,16,31
+fi_tomato_salmonella_2021,Lettuce,43,43,1,8
+fi_tomato_salmonella_2021,Baked potato,19,15,1,6
+fi_tomato_salmonella_2021,Lingonberry,10,9,4,13
+fi_tomato_salmonella_2021,Tomato salad,37,29,5,11
+fi_tomato_salmonella_2021,Beef red wine,15,19,0,4
+fi_tomato_salmonella_2021,Pulled pork,20,19,0,2
+fi_tomato_salmonella_2021,Chips,0,3,13,21
+fi_tomato_salmonella_2021,Steak,0,3,13,21
+fi_tomato_salmonella_2021,Naan bread,28,15,8,8
+fi_tomato_salmonella_2021,Chickpea stew,9,11,18,13
+fi_tomato_salmonella_2021,Cabbage stew,9,11,5,11
+fi_tomato_salmonella_2021,Yogurt sauce,23,16,5,6
+fi_tomato_salmonella_2021,Cooked vegetables,13,14,3,6
+fi_tomato_salmonella_2021,Salmon mousse,15,13,5,7
+fi_tomato_salmonella_2021,Butter potato,13,18,2,5
+fi_tomato_salmonella_2021,Cucumber,21,36,2,2
+fi_tomato_salmonella_2021,Green beans,12,7,22,17
+fi_tomato_salmonella_2021,Rice,34,24,1,1
+fi_tomato_salmonella_2021,Spread,9,15,13,19
+fi_tomato_salmonella_2021,Bread,9,16,12,20
+fi_tomato_salmonella_2021,Tomato (fresh),20,31,4,6
+fi_tomato_salmonella_2021,Cream,0,2,0,0
+fi_tomato_salmonella_2021,Butter chicken,36,25,0,0
+fi_tomato_salmonella_2021,Beetroot,0,3,0,1
+fi_tomato_salmonella_2021,Sweet potato,0,2,0,0
+fi_tomato_salmonella_2021,Vegetable stew,0,2,0,0
+it_rice_salad_listeria_1993,Rice salad,18,2,0,19
+it_rice_salad_listeria_1993,Fruit tart,14,11,4,10
+it_rice_salad_listeria_1993,Onion relish,7,3,11,18
+it_rice_salad_listeria_1993,Salmon canape,9,6,9,15
+it_rice_salad_listeria_1993,Cheese canape,7,5,11,16
+it_rice_salad_listeria_1993,Cream puff,11,12,7,9
+it_rice_salad_listeria_1993,Spinach pie,3,3,15,18
+it_rice_salad_listeria_1993,Vol-au-vent,8,11,10,10
+it_rice_salad_listeria_1993,Pizza,9,21,9,0
+au_pate_party_2012,Nuts,2,11,12,27
+au_pate_party_2012,Olives,3,9,11,32
+au_pate_party_2012,Chicken liver pate,14,12,1,30
+au_pate_party_2012,Mussels mariniere,1,28,14,14
+au_pate_party_2012,Duck fillet with orange glaze,6,18,9,24
+au_pate_party_2012,Chateaubriand with bearnaise sauce,9,24,6,17
+au_pate_party_2012,Flourless chocolate cake,6,17,9,25
+au_pate_party_2012,Rhubarb creme brulee,11,24,4,18
+au_pate_party_2012,Chocolate sponge birthday cake,1,12,14,29
+au_pate_party_2012,Chocolates,3,6,10,25
+kh_octopus_wedding_2012,Vegetables salad with raw octopus,48,11,4,6
+kh_octopus_wedding_2012,Chicken soup with coconut milk,36,9,16,8
+kh_octopus_wedding_2012,Pork salad,43,11,9,6
+kh_octopus_wedding_2012,Fish with sauce,38,12,14,5
+kh_octopus_wedding_2012,Chicken soup with lime,40,10,12,7
+kh_octopus_wedding_2012,Rice,42,13,10,4
+kh_octopus_wedding_2012,Ice,47,14,5,3
+kh_octopus_wedding_2012,Water,38,11,14,6
+kh_octopus_wedding_2012,Beer,20,7,32,10
+kh_octopus_wedding_2012,Soft drink,24,6,28,11
+fi_wedding_norovirus_2012,Salmon with basil,22,15,0,0
+fi_wedding_norovirus_2012,Shrimp salad,17,10,2,4
+fi_wedding_norovirus_2012,Baltic herring rolls,14,6,5,7
+fi_wedding_norovirus_2012,Olive rosemary focaccia,12,4,6,5
+fi_wedding_norovirus_2012,Country salad with chicken meat,15,8,4,4
+fi_wedding_norovirus_2012,Castle roast beef,15,9,6,6
+fi_wedding_norovirus_2012,Garlic potatoes,19,12,2,2
+fi_wedding_norovirus_2012,Watermelon feta salad,17,10,4,3
+fi_wedding_norovirus_2012,Rye buttons,6,3,10,6
+fi_wedding_norovirus_2012,Olive oil and white balsamic vinegar,7,4,8,5
+fi_wedding_norovirus_2012,Sugar frosting,20,13,3,2
+fi_wedding_norovirus_2012,Vanilla cream puffs,14,7,8,4
+fi_wedding_norovirus_2012,Sour cream herb sauce,9,6,7,3
+fi_wedding_norovirus_2012,Baked root vegetables,19,9,1,0
+fi_wedding_norovirus_2012,Water,22,13,0,1
+fi_wedding_norovirus_2012,Tea,5,0,16,12
+fi_wedding_norovirus_2012,Juice,10,6,13,9
+fi_wedding_norovirus_2012,Mineral water,12,8,8,5
+fi_wedding_norovirus_2012,Coffee,18,13,5,2
+fi_wedding_norovirus_2012,Homemade rye beer,2,4,16,9
+fi_wedding_norovirus_2012,Milk,0,1,21,12
+gr_christening_2016,Savoury pie with cheese,47,48,7,17
+gr_christening_2016,Savoury pie with spinach,34,34,21,32
+gr_christening_2016,Aubergine with minced meat and bechamel,46,45,9,21
+gr_christening_2016,Vineyard leaves filled with rice,35,41,20,25
+gr_christening_2016,Burger,46,47,9,19
+gr_christening_2016,Stew meat,24,21,30,45
+gr_christening_2016,Cheesy penne pasta,50,13,6,53
+gr_christening_2016,Greek salad,17,20,38,46
+gr_christening_2016,Green salad,17,15,38,51
+gr_christening_2016,Feta cheese,20,15,34,50
+gr_christening_2016,Dip with cheese and pepper,22,18,33,48
+gr_christening_2016,Oven-roasted potatoes,17,13,35,53
+gr_christening_2016,Biscuit cake,24,36,32,28
+gr_christening_2016,Cheesecake,24,20,32,41
+gr_christening_2016,Chocolate pastry,24,19,35,46
+gr_christening_2016,Homemade cake (lemon pie),5,8,46,52
+gr_christening_2016,Chocolate fondue fountain,4,7,49,56
+us_ct_catered_beef_2016,Tripe,12,5,4,5
+us_ct_catered_beef_2016,Fish,9,3,7,7
+us_ct_catered_beef_2016,Pork,10,5,6,5
+us_ct_catered_beef_2016,Chicken,9,6,7,4
+us_ct_catered_beef_2016,Beef,16,7,0,3
+us_ct_catered_beef_2016,Noodles,11,7,5,3
+us_ct_catered_beef_2016,Mixed vegetables,8,4,8,6
+us_ct_catered_beef_2016,Spring rolls,14,7,2,3
+us_ct_catered_beef_2016,Cake,10,2,6,8
+us_ct_catered_beef_2016,Pudding,7,3,9,7
+us_ct_catered_beef_2016,Yam dessert,10,4,6,6
+us_ct_catered_beef_2016,Rice,15,9,1,1
+us_ct_catered_beef_2016,Grapes,9,5,7,5
+us_ct_catered_beef_2016,Mango salad,6,4,10,6
+us_ct_catered_beef_2016,Muffin,5,1,11,9
+us_ct_catered_beef_2016,Bagel,8,2,8,8
+us_ct_catered_beef_2016,Coffee,11,2,5,8
+us_ct_catered_beef_2016,Juice,5,2,11,8
+us_ct_catered_beef_2016,Water,15,10,1,0
+us_ct_catered_beef_2016,Soda,4,2,12,8
+in_palghar_halwa_2018,Gaajar halwa,56,35,3,24
+in_palghar_halwa_2018,Paneer,45,40,14,19
+in_palghar_halwa_2018,Dal rice,58,53,1,6
+in_palghar_halwa_2018,Water,43,50,16,9
+in_palghar_halwa_2018,Papad,34,40,25,19
+in_palghar_halwa_2018,Pickle,17,20,42,39
+in_palghar_halwa_2018,Okra fry,30,38,29,21
+in_palghar_halwa_2018,Green salad,28,41,31,18
+in_palghar_halwa_2018,Kothimbir vadi,24,39,35,20
+in_palghar_halwa_2018,Poori aloo,19,36,40,23
+in_palghar_halwa_2018,Pineapple juice,8,20,51,39
+in_palghar_halwa_2018,Cabbage,4,11,55,48
+in_cuddalore_rally_2015,Lunch: Lemon rice,32,17,4,2
+in_cuddalore_rally_2015,Lunch: Packaged water,36,19,1,1
+in_cuddalore_rally_2015,Lunch: Curd rice,26,15,10,4
+in_cuddalore_rally_2015,Lunch: Lemon pickle,26,17,10,2
+in_cuddalore_rally_2015,Dinner: Lemon rice,32,4,4,15
+in_cuddalore_rally_2015,Dinner: Packaged water,36,19,1,1
+in_cuddalore_rally_2015,Dinner: Curd rice,3,2,33,17
+in_cuddalore_rally_2015,Dinner: Lemon pickle,5,3,31,16
+uk_eid_liver_2021,Raw liver,9,0,8,12
+uk_eid_liver_2021,Lamb,17,9,0,3
+uk_eid_liver_2021,Pepsi,3,6,14,6
+uk_eid_liver_2021,Lemonade with yoghurt,8,2,9,10
+uk_eid_liver_2021,Watermelon,7,9,10,3
+uk_eid_liver_2021,Stew,3,5,14,7
+uk_eid_liver_2021,Kisra (flat bread),3,5,14,7
+uk_eid_liver_2021,Fresh tea,3,0,14,12
+uk_eid_liver_2021,Cooked liver dish,3,0,14,12
+uk_eid_liver_2021,Kunafa (pastry dessert),7,8,10,4
+uk_eid_liver_2021,Lemonade alone,4,1,13,11
+uk_eid_liver_2021,Mixed green salad,7,7,10,5
+uk_eid_liver_2021,Other drink,8,4,9,8
+uk_eid_liver_2021,Spicy sauce,9,5,8,7
+uk_eid_liver_2021,Mixed carrot salad,2,1,15,11
+uk_eid_liver_2021,Pickled salad,2,2,15,10
+uk_eid_liver_2021,Hummus,2,2,15,10
+uk_eid_liver_2021,Basbousa,6,4,11,8
+uk_eid_liver_2021,Aubergine salad,4,3,13,9
+in_dibrugarh_shigella_2022,Cake,22,13,3,3
+in_dibrugarh_shigella_2022,Rice and daal,22,15,3,1
+in_dibrugarh_shigella_2022,Egg curry,23,13,2,3
+in_dibrugarh_shigella_2022,Chicken curry,23,7,2,9
+in_dibrugarh_shigella_2022,Chicken intestine fry,9,3,16,13
+in_dibrugarh_shigella_2022,Pork fry,7,2,18,14
+in_dibrugarh_shigella_2022,Fish fry,20,13,5,3
+ug_funeral_aeromonas_2024,Mon supper: Beef stew,26,23,16,37
+ug_funeral_aeromonas_2024,Mon supper: Brown rice,36,44,6,16
+ug_funeral_aeromonas_2024,Mon supper: White rice,6,16,36,44
+ug_funeral_aeromonas_2024,Tue breakfast: Leftover beef stew,38,4,1,6
+ug_funeral_aeromonas_2024,Tue breakfast: Leftover brown rice,38,4,1,6
+ug_funeral_aeromonas_2024,Tue breakfast: Black tea,11,13,5,9
+in_kutch_curd_2023,Curd,81,120,7,95
+in_kutch_curd_2023,Dahi puri,27,80,5,76
+in_kutch_curd_2023,Dahi vada,25,65,4,60
+in_kutch_curd_2023,Raita,21,57,8,64
+in_kutch_curd_2023,Butter milk,19,62,6,82
+in_kutch_curd_2023,Pav bhaji,12,58,8,56
+in_kutch_curd_2023,Chole bhature,10,65,6,48
+in_kutch_curd_2023,Vada pav,8,45,5,47
+in_kutch_curd_2023,Idli sambhar,6,53,3,42
+in_kutch_curd_2023,Veg Sandwich,4,42,4,52
+in_assam_prasad_2023,Prasad,64,6,1,29
+in_assam_prasad_2023,Khichri,44,33,21,2
+in_assam_prasad_2023,Water,41,30,24,5
+gh_medinya_cholera_2011,Fufu with Groundnut soup,15,18,2,30
+gh_medinya_cholera_2011,Fufu,16,25,1,23
+gh_medinya_cholera_2011,Groundnut Soup,15,27,2,21
+gh_medinya_cholera_2011,Rice,0,2,17,46
+gh_medinya_cholera_2011,Palm nut Soup,2,15,15,33
+gh_medinya_cholera_2011,Well 1,16,44,1,4
+gh_medinya_cholera_2011,Well 2,14,46,3,2
+gh_medinya_cholera_2011,Rain water,1,4,16,44
+gh_medinya_cholera_2011,Yam,0,3,17,45
+ir_hajj_caravan_2011,Yoghurt,16,62,1,1
+ir_hajj_caravan_2011,Cucumber,15,62,2,1
+ir_hajj_caravan_2011,Bread (first row),15,62,2,1
+ir_hajj_caravan_2011,Pears,11,52,6,11
+ir_hajj_caravan_2011,Orange,15,59,2,4
+ir_hajj_caravan_2011,Honey,13,57,4,6
+ir_hajj_caravan_2011,Cheese,14,55,3,8
+ir_hajj_caravan_2011,Spreads,9,44,8,19
+ir_hajj_caravan_2011,Milk,11,52,6,11
+ir_hajj_caravan_2011,Bread (second row),11,50,6,13
+ir_hajj_caravan_2011,Rice,15,54,2,9
+ir_hajj_caravan_2011,Tuna conserve,15,52,2,11
+at_wedding_mushroom_2012,Vegetables (menu 1),17,44,9,20
+at_wedding_mushroom_2012,Pork medallion,19,46,7,18
+at_wedding_mushroom_2012,Vegetables (menu 2),9,15,17,49
+at_wedding_mushroom_2012,Tagliatelle,9,15,17,49
+at_wedding_mushroom_2012,Fish filet,9,16,17,48
+at_wedding_mushroom_2012,Mushrooms,13,14,13,50
+at_wedding_mushroom_2012,Hot raspberries,21,56,5,8
+at_wedding_mushroom_2012,Chocolate souffle,22,58,4,6
+at_wedding_mushroom_2012,Goulash soup,10,22,16,42
+at_wedding_mushroom_2012,Wedding cake,21,38,5,26
+pl_warsaw_carrots_2012,Vegetable salad,61,29,34,64
+pl_warsaw_carrots_2012,Stewed fish with vegetables,48,19,48,74
+pl_warsaw_carrots_2012,Carp in aspic,37,15,57,79
+pl_warsaw_carrots_2012,Salmon cones with crab mousse,31,11,60,75
+pl_warsaw_carrots_2012,Salmon rolls with vegetables,46,26,46,66
+pl_warsaw_carrots_2012,Herring with sour cream,23,10,68,80
+pl_warsaw_carrots_2012,Tatar steak,38,24,55,69
+pl_warsaw_carrots_2012,Roasted meat (types of sausages),46,31,49,63
+pl_warsaw_carrots_2012,Any dish containing frozen carrots (combined),93,65,4,30
+gh_adeiso_waakye_2014,Waakye,34,40,2,16
+gh_adeiso_waakye_2014,Rice,13,18,23,38
+gh_adeiso_waakye_2014,Ampesi,4,11,32,45
+gh_adeiso_waakye_2014,Gari,6,9,30,47
+gh_adeiso_waakye_2014,Spaghetti,21,14,15,42
+gh_adeiso_waakye_2014,Wele,1,0,35,63
+gh_adeiso_waakye_2014,Salad,7,11,29,45
+gh_adeiso_waakye_2014,Fish,9,14,27,42
+gh_adeiso_waakye_2014,Beef,1,3,35,53
+gh_adeiso_waakye_2014,Egg,14,15,22,41
+gh_adeiso_waakye_2014,Nkontomire,6,15,30,41
+gh_adeiso_waakye_2014,Tomato Gravy,30,36,6,20
+gh_adeiso_waakye_2014,Shitor,34,40,2,16
+gh_adeiso_waakye_2014,Sachet Water,20,23,16,33
+uk_suffolk_rice_2002,Egg fried rice,31,5,7,9
+uk_suffolk_rice_2002,Special fried rice,13,0,25,14
+uk_suffolk_rice_2002,Chicken fried rice,9,0,29,14
+cn_cruise_norovirus_2017,Lunch: Cold potherb,41,4,24,51
+cn_cruise_norovirus_2017,Lunch: Cold garlic sprout,40,8,25,47
+cn_cruise_norovirus_2017,Lunch: Lettuce salad,18,7,47,48
+cn_cruise_norovirus_2017,Dinner: Cold broad bean,33,3,32,52
+cn_cruise_norovirus_2017,Dinner: Cold cucumber,27,6,38,49
+cn_cruise_norovirus_2017,Dinner: Chicken with chili,23,8,42,47
+kr_kimbap_bazaar_2017,Kimbap,162,5,1,6
+kr_kimbap_bazaar_2017,Feast noodles,105,4,58,7
+kr_kimbap_bazaar_2017,Fish cake soup,64,2,97,11
+kr_kimbap_bazaar_2017,Smoked chicken,48,3,115,8
+kr_kimbap_bazaar_2017,Korean pancake,116,7,47,4
+kr_kimbap_bazaar_2017,Tteok boki,60,7,103,4
+kr_kimbap_bazaar_2017,Rice cake,29,5,134,6
+se_halland_eiec_2017,Root vegetables (salad buffet),50,102,25,124
+se_halland_eiec_2017,Beans (salad buffet),30,48,45,178
+se_halland_eiec_2017,Plaice,51,109,24,117
+se_halland_eiec_2017,Julienne vegetables,29,52,28,112
+se_halland_eiec_2017,Raw vegetables (salad buffet),26,44,49,182
+se_halland_eiec_2017,Tomato and onion salad (salad buffet),48,104,27,122
+se_halland_eiec_2017,Bean salad,21,34,54,192
+se_halland_eiec_2017,Leafy greens (salad buffet),45,107,30,119
+se_microsporidia_hotel_2009,Coffee break: Cheese sandwich,130,262,3,34
+se_microsporidia_hotel_2009,Coffee break: Coffee,108,214,25,81
+se_microsporidia_hotel_2009,Coffee break: Tea,15,41,118,257
+se_microsporidia_hotel_2009,Coffee break: Milk,47,76,86,219
+se_microsporidia_hotel_2009,Coffee break: Dry cake,17,24,115,267
+se_microsporidia_hotel_2009,Coffee break: Fruit (grouped),21,63,113,236
+se_microsporidia_hotel_2009,Lunch: Mashed potatoes,128,260,6,32
+se_microsporidia_hotel_2009,Lunch: Salmon,129,278,5,20
+se_microsporidia_hotel_2009,Lunch: White wine sauce,117,238,14,29
+se_microsporidia_hotel_2009,Lunch: Thyme,99,192,24,61
+se_microsporidia_hotel_2009,Lunch: Salad,117,219,8,40
+se_microsporidia_hotel_2009,Lunch: Boiled vegetables,95,205,28,55
+se_microsporidia_hotel_2009,Lunch: Quorn filet,3,15,130,277
+se_microsporidia_hotel_2009,Lunch: Boiled potatoes,13,34,118,253
+se_microsporidia_hotel_2009,Lunch: Grilled vegetables,16,20,97,242
+se_microsporidia_hotel_2009,Lunch: Chilli sauce,3,14,112,251
+se_microsporidia_hotel_2009,Lunch: Bottled sparkling water,93,183,41,111
+se_microsporidia_hotel_2009,Lunch: Tap water,12,19,121,276
+se_microsporidia_hotel_2009,Lunch: Beer,34,87,100,206
+se_microsporidia_hotel_2009,Lunch: Dry cake,56,88,68,187
+se_microsporidia_hotel_2009,Lunch: Bread,101,175,24,113
+se_microsporidia_hotel_2009,Lunch: Butter,82,154,43,129
+se_microsporidia_hotel_2009,Lunch: Coffee,88,178,44,112
+se_microsporidia_hotel_2009,Lunch: Tea,5,12,129,277
+se_microsporidia_hotel_2009,Lunch: Milk,34,59,99,227
+sa_mina_rice_2005,Rice,16,25,0,9
+sa_mina_rice_2005,Meat,15,25,1,9
+sa_mina_rice_2005,Dessert,6,6,10,28
+sa_mina_rice_2005,Beans,5,6,11,28
+sa_mina_rice_2005,Jews mallow,3,4,13,30
+stegen_1998,tiramisu,94,27,7,158
+stegen_1998,white chocolate mousse,49,23,49,156
+stegen_1998,dark chocolate mousse,76,37,26,148
+stegen_1998,beer,30,76,69,96
+stegen_1998,red jelly,45,34,58,154
+stegen_1998,fruit salad,46,25,57,163
+stegen_1998,tomato,35,48,68,140
+stegen_1998,mince,32,55,71,133
+stegen_1998,salmon,37,67,63,120
+stegen_1998,horseradish,30,42,72,145
+stegen_1998,chicken wings,33,51,70,137
+stegen_1998,roast beef,8,21,95,167
+stegen_1998,pork,48,72,54,115
+copenhagen_2006,tuna mousse,155,116,60,42
+copenhagen_2006,shrimps,149,106,65,52
+copenhagen_2006,green salad,123,93,82,61
+copenhagen_2006,roasted veal,200,138,14,22
+copenhagen_2006,pasta salad with pesto,201,137,13,23
+copenhagen_2006,rocket salad with beans and tomato,113,98,95,59
+copenhagen_2006,cold red pepper sauce,90,59,106,92
+copenhagen_2006,bread rolls,195,147,16,13
+copenhagen_2006,champagne,186,130,21,27
+copenhagen_2006,draught beer,165,116,41,37
+copenhagen_2006,red wine,41,39,150,109
+copenhagen_2006,white wine,149,111,54,44
+thai_sportsday_1990,beef curry,447,551,22,69
+thai_sportsday_1990,salted egg,448,554,21,66
+thai_sportsday_1990,eclair,383,300,15,279
+thai_sportsday_1990,water,458,605,10,15
+braenderup_2021,galia melon,12,7,20,259
+braenderup_2021,cantaloupe melon,9,7,23,259
+braenderup_2021,honeydew melon,12,18,20,248
+braenderup_2021,other melon,2,0,30,266
+braenderup_2021,watermelon,10,33,22,233
+braenderup_2021,apple,29,205,3,59
+braenderup_2021,strawberry,11,84,20,182
+braenderup_2021,raspberry,4,55,27,211
+braenderup_2021,blueberry,13,85,18,181
+braenderup_2021,blackberry,0,7,31,259
