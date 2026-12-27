@@ -2,15 +2,38 @@
 
 Which dish should the lab test first after a shared meal makes people ill?
 
-In January 2026, 604 of 3,976 people fell ill after one batch of free school-programme meals in Wonogiri, Indonesia. The answers were collected with an online form, and the authors say they had [no comparison group](https://jurnal2.globalhealthsciencegroup.com/index.php/PICNHS/article/download/1632/1032/8823). Without the people who stayed well, a dish that everybody ate looks as guilty as the dish that made them ill.
+At least [466 million children](https://publications.wfp.org/2024/state-of-school-feeding/chapters/) get school meals. When one of those meals makes people ill, asking only the ill can mislead: a dish that everybody ate looks as guilty as the dish that made them ill.
 
-TrayTrace is one web page for the health officer or school nurse who has to choose. They ask everyone who shared the meal, ill or well, with a normal Google Form. They open the CSV file in TrayTrace and get one of three answers:
+TrayTrace is one web page for the local health officer who has to choose. The school sends everyone who shared the meal, ill or well, a normal Google Form. The officer opens the CSV file in TrayTrace and gets one of three answers:
 
 - one dish to test first
 - several dishes to test, because the answers cannot separate them
 - not enough evidence yet
 
 It is a reason to test a dish. It is not proof.
+
+## Why it matters
+
+- **School outbreaks are large.** Schools had 6.1% of outbreaks but 22.3% of the people ill in the [EU in 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13853413/) (outbreaks with strong evidence only), and 17.5% against 44.7% in [South Korea from 2018 to 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12480352/). Both include kindergartens. Definitions differ, so these figures should not be added or ranked.
+- **The food often stays unknown.** US investigators identified a food in [2,442 of 5,760 outbreaks](https://www.cdc.gov/mmwr/volumes/67/ss/ss6710a1.htm) (42%) from 2009 to 2015.
+- **A comparison group goes with better results.** In [1,200 US outbreaks](https://doi.org/10.1093/cid/cis232) from 2003 to 2008, a food was identified in 47% of those investigated with a case-control or cohort study and in 14% of the others. This is an association, not proof that the comparison was the reason.
+- **Some reports have nobody to compare.** In January 2026, 604 of 3,976 people fell ill after one batch of free school-programme meals in Wonogiri, Indonesia. The authors say they had [no comparison group](https://jurnal2.globalhealthsciencegroup.com/index.php/PICNHS/article/download/1632/1032/8823).
+
+We found no worldwide count of illness caused by school meals.
+
+## What already exists
+
+The method is not new, and TrayTrace is not the first tool to use it. The closest we found:
+
+| Tool | What the user needs |
+|---|---|
+| [Epi Info](https://www.cdc.gov/epiinfo/index.html), CDC | Installation. CDC ended development and support in September 2025; the desktop version still runs |
+| [`CSTable`](https://search.r-project.org/CRAN/refmans/EpiStats/html/CSTable.html), R package EpiStats | R, and answers coded as 0 and 1 |
+| [Excel table](https://foodsafetycoe.org/tool/11622/), New York State | Four counts typed in for each food |
+| [OpenEpi](https://www.openepi.com/BriefDoc/About.htm) | Counts typed in |
+| [A Japanese program from 1995](https://www.jstage.jst.go.jp/article/jsfm1994/12/3/12_3_173/_article/-char/en) | A PC of that time; we read only the abstract |
+
+We did not find one that opens a form's CSV in a browser with nothing to install, and says in words when dishes cannot be separated or the evidence is too thin.
 
 ## Try it
 
@@ -35,7 +58,7 @@ Comparing people who ate a food with people who did not is standard outbreak pra
 
 ## How often is it right?
 
-We collected 89 published outbreaks with counts for each dish: 1,015 dishes, 10 of the outbreaks in Indonesia. The engine and the scoring rule were written before we had seen any of these tables, and neither was changed afterwards. The commit history does not show that order.
+We collected 89 published outbreaks with counts for each dish: 1,015 dishes, 10 of the outbreaks in Indonesia. The 38 in the first row below come from 18 countries. The engine and the scoring rule were written before we had seen any of these tables, and neither was changed afterwards. The commit history does not show that order.
 
 | What backs the named dish | Same dish first | Not enough evidence | Another dish first | Total |
 |---|---|---|---|---|
@@ -60,7 +83,7 @@ If we leave out the cases marked WEAK, PARTIAL or WATERBORNE in `outbreaks.csv`,
 
 ## Privacy
 
-The CSV file stays on the device. The page's security policy blocks it from sending data anywhere. The form steps ask for no names and no email addresses.
+The CSV file stays on the device. The page's security policy blocks it from sending data anywhere. The form steps ask for no names and no email addresses. The form provider, such as Google, still stores the answers until someone deletes them.
 
 ## Files
 

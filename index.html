@@ -88,6 +88,7 @@ canvas { display: block; width: 100%; height: 36px; }
 .score tbody tr, #outbreaks tr { border-top: 1px solid #14201a40; }
 .score b { display: block; font-size: 1.7rem; line-height: 1.1; }
 .score i { display: block; height: 14px; margin-top: .3rem; width: calc(var(--n) * 7px); background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 7px); }
+.share i { width: calc(var(--n) * 5px); background: var(--ink); }
 summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 700; width: fit-content; }
 .list th, .list td { padding: .5rem 1rem .5rem 0; vertical-align: top; }
 .list thead th { font-weight: 700; }
@@ -140,8 +141,8 @@ summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 700;
     <b>TrayTrace</b>
     <div>
       <h1>A school lunch made people ill. Which dish should the lab test first?</h1>
-      <p>TrayTrace helps a school nurse or health officer decide. Ask everyone who shared the meal, ill or well, what they ate. It compares the answers dish by dish.</p>
-      <p class="quiet">In January 2026, 604 of 3,976 people fell ill after free school meals in Wonogiri, Indonesia. <a href="https://jurnal2.globalhealthsciencegroup.com/index.php/PICNHS/article/download/1632/1032/8823">The report</a> had no well people to compare them with. TrayTrace adds that comparison.</p>
+      <p>TrayTrace helps the local health officer decide. The school asks everyone who shared the meal, ill or well, what they ate. TrayTrace compares the answers dish by dish.</p>
+      <p class="quiet">At least <a href="https://publications.wfp.org/2024/state-of-school-feeding/chapters/">466 million children</a> get school meals. When a meal makes people ill, the well people matter too: across <a href="https://doi.org/10.1093/cid/cis232">1,200 US outbreaks</a>, investigators identified the food in 47% of those studied with a comparison group, and in 14% of the others.</p>
     </div>
     <span>Your outbreak</span>
     <div class="tools">
@@ -158,9 +159,28 @@ summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 700;
   <div id="result"></div>
 
   <section class="doc">
+    <h2>Why it matters</h2>
+    <div>
+      <p>A shared kitchen feeds many children at once, so a school outbreak tends to make more people ill than other outbreaks.</p>
+      <table class="score share">
+        <thead><tr><td></td><th scope="col">Schools’ share of outbreaks</th><th scope="col">Schools’ share of people ill</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13853413/">European Union, 2025</a></th><td><b>6%</b><i style="--n:6.1"></i></td><td><b>22%</b><i style="--n:22.3"></i></td></tr>
+          <tr><th scope="row"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12480352/">South Korea, 2018 to 2022</a></th><td><b>18%</b><i style="--n:17.5"></i></td><td><b>45%</b><i style="--n:44.7"></i></td></tr>
+          <tr><th scope="row"><a href="https://pubmed.ncbi.nlm.nih.gov/25796698/">United States, 2000 to 2010</a></th><td><b>4%</b><i style="--n:3.8"></i></td><td><b>8%</b><i style="--n:8.2"></i></td></tr>
+        </tbody>
+      </table>
+      <p class="quiet">Countries count differently, so compare the two columns, not the rows. The EU row has only outbreaks with strong evidence. The EU and South Korea include kindergartens.</p>
+      <p>The food often stays unknown. US investigators identified one in <a href="https://www.cdc.gov/mmwr/volumes/67/ss/ss6710a1.htm">42% of 5,760 outbreaks</a> from 2009 to 2015. Outbreaks with a comparison group did better, but that does not prove the comparison was the reason.</p>
+      <p>Sometimes nobody can compare. In January 2026, 604 of 3,976 people fell ill after free school meals in Wonogiri, Indonesia, and <a href="https://jurnal2.globalhealthsciencegroup.com/index.php/PICNHS/article/download/1632/1032/8823">the report</a> had no comparison group.</p>
+      <p>One free tool has lost its support. The US health agency CDC <a href="https://www.cdc.gov/epiinfo/index.html">stopped developing and supporting Epi Info</a>, its outbreak software, in September 2025.</p>
+    </div>
+  </section>
+
+  <section class="doc">
     <h2>How often it is right</h2>
     <div>
-      <p>We ran TrayTrace’s ranking on 38 published outbreaks where a lab finding in the food or water backs the dish investigators named.</p>
+      <p>We ran TrayTrace’s ranking on 38 published outbreaks from <span id="countries"></span> countries where a lab finding in the food or water backs the dish investigators named.</p>
       <table class="score">
         <thead><tr><td></td><th scope="col">Same dish first</th><th scope="col">Not enough evidence, or a tie</th><th scope="col">Another dish first</th></tr></thead>
         <tbody>
@@ -192,7 +212,7 @@ summary { min-height: 44px; padding: .6rem 0; cursor: pointer; font-weight: 700;
         <li>When answers stop coming in, download the responses as CSV, unzip the file and open it here.</li>
       </ol>
       <p class="quiet">Indonesian answers work too: Sakit, Sehat, Makan, Tidak makan, Tidak ingat.</p>
-      <p class="quiet">The browser blocks this page from sending your file anywhere.</p>
+      <p class="quiet">The browser blocks this page from sending your file anywhere. Google still stores the form answers, so delete the form when you no longer need it.</p>
       </div>
   </section>
 
@@ -339,6 +359,7 @@ for (const x of EXAMPLES) $('examples').append(el('button', { className: 'link',
 showExample(EXAMPLES[0]);
 
 const schools = EVIDENCE.filter(o => /school|college/i.test(o.setting)), n = outcome => schools.filter(o => o.outcome === outcome).length;
+$('countries').textContent = new Set(EVIDENCE.map(o => o.country)).size;
 $('schools').textContent = `${schools.length} of the 38 involved a school or college. There it put the same dish first in ${n('right')}, had too little evidence in ${n('unclear')} and put another dish first in ${n('wrong')}.`;
 for (const o of EVIDENCE) $('outbreaks').append(el('tr', { className: o.outcome },
   el('th', { scope: 'row' }, el('a', { href: o.url, textContent: `${o.country}, ${o.year}` }), `: ${o.setting}`), el('td', { textContent: o.dish }),
