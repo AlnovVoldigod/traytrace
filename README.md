@@ -14,7 +14,9 @@ It is a reason to test a dish. It is not proof.
 
 ## Try it
 
-Open `index.html` in a browser. There is nothing to install. Three real outbreaks are built in. To try the upload, use `practice-answers.csv`: the real Oswego answers in the format Google Forms exports. In the table, each column is one person and each row is a dish; choose a dish to line people up by it. The page lists the steps for making the form.
+**Live demo: <https://traytrace.vercel.app>**
+
+Or open `index.html` in a browser. There is nothing to install. Three real outbreaks are built in. To try the upload, use `practice-answers.csv`: the real Oswego answers in the format Google Forms exports. In the table, each column is one person and each row is a dish; choose a dish to line people up by it. The page lists the steps for making the form.
 
 ```
 node --test          # 11 tests
